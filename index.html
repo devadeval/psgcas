@@ -1,0 +1,1441 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PSG Legacy | Digital Heart of PSG CAS</title>
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Explore the 79-year legacy, values, outstanding placements, distinguished alumni, and AI-powered career hub of PSG College of Arts & Science, Coimbatore.">
+  <meta name="keywords" content="PSG CAS, PSG College of Arts and Science, Coimbatore, Placement Hub, Alumni Network, Higher Education India">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind Play CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            psg: {
+              blue: '#003366',
+              lightblue: '#00509d',
+              gold: '#D4AF37',
+              goldhover: '#C59B27',
+              dark: '#0b0f19',
+              carddark: '#111827'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            outfit: ['Outfit', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="grid-bg min-h-screen text-slate-800 dark:text-slate-100 transition-colors duration-300">
+
+  <!-- Particle Background overlay -->
+  <div id="particles-container" class="fixed inset-0 pointer-events-none z-0 overflow-hidden"></div>
+
+  <!-- Outer Shell -->
+  <div class="relative min-h-screen flex flex-col md:flex-row z-10">
+
+    <!-- Sidebar Navigation -->
+    <aside id="sidebar" class="w-full md:w-64 lg:w-72 glass border-r border-slate-200/80 dark:border-white/10 flex flex-col justify-between transition-all duration-300 shrink-0 z-40 fixed md:sticky top-0 h-screen md:h-auto -translate-x-full md:translate-x-0">
+      
+      <!-- Top Brand -->
+      <div class="p-6 border-b border-slate-200/80 dark:border-white/10 flex items-center justify-between">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-psg-blue/10 dark:bg-white/10 p-1 flex items-center justify-center border border-psg-gold/50 shadow-inner">
+            <img src="psg_logo.png" alt="PSG CAS Crest" class="w-full h-full object-contain">
+          </div>
+          <div>
+            <h1 class="font-outfit font-extrabold text-lg leading-tight tracking-wider text-psg-blue dark:text-white">
+              PSG <span class="text-psg-gold">LEGACY</span>
+            </h1>
+            <p class="text-[10px] tracking-widest text-slate-400 font-bold uppercase">Since 1947</p>
+          </div>
+        </div>
+        <!-- Close Mobile Nav Button -->
+        <button id="close-sidebar-btn" class="md:hidden p-2 rounded-lg text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <!-- Navigation Tabs Links -->
+      <nav class="flex-1 overflow-y-auto px-4 py-6 space-y-1 scrollbar-thin">
+        
+        <button data-tab="hero" class="tab-link active flex items-center gap-3 w-full px-4 py-3 rounded-xl text-left font-outfit font-medium text-sm transition-all duration-200 hover:bg-psg-blue/5 dark:hover:bg-white/5 text-slate-600 dark:text-slate-400 [&.active]:bg-gradient-to-r [&.active]:from-psg-blue/10 [&.active]:to-psg-lightblue/5 [&.active]:text-psg-blue dark:[&.active]:text-white [&.active]:border-l-4 [&.active]:border-psg-gold shadow-sm">
+          <i data-lucide="home" class="w-5 h-5"></i>
+          <span>Campus Hub</span>
+        </button>
+
+        <button data-tab="about" class="tab-link flex items-center gap-3 w-full px-4 py-3 rounded-xl text-left font-outfit font-medium text-sm transition-all duration-200 hover:bg-psg-blue/5 dark:hover:bg-white/5 text-slate-600 dark:text-slate-400 [&.active]:bg-gradient-to-r [&.active]:from-psg-blue/10 [&.active]:to-psg-lightblue/5 [&.active]:text-psg-blue dark:[&.active]:text-white [&.active]:border-l-4 [&.active]:border-psg-gold">
+          <i data-lucide="info" class="w-5 h-5"></i>
+          <span>About PSG CAS</span>
+        </button>
+
+        <button data-tab="heritage" class="tab-link flex items-center gap-3 w-full px-4 py-3 rounded-xl text-left font-outfit font-medium text-sm transition-all duration-200 hover:bg-psg-blue/5 dark:hover:bg-white/5 text-slate-600 dark:text-slate-400 [&.active]:bg-gradient-to-r [&.active]:from-psg-blue/10 [&.active]:to-psg-lightblue/5 [&.active]:text-psg-blue dark:[&.active]:text-white [&.active]:border-l-4 [&.active]:border-psg-gold">
+          <i data-lucide="history" class="w-5 h-5"></i>
+          <span>Heritage Timeline</span>
+        </button>
+
+        <button data-tab="culture" class="tab-link flex items-center gap-3 w-full px-4 py-3 rounded-xl text-left font-outfit font-medium text-sm transition-all duration-200 hover:bg-psg-blue/5 dark:hover:bg-white/5 text-slate-600 dark:text-slate-400 [&.active]:bg-gradient-to-r [&.active]:from-psg-blue/10 [&.active]:to-psg-lightblue/5 [&.active]:text-psg-blue dark:[&.active]:text-white [&.active]:border-l-4 [&.active]:border-psg-gold">
+          <i data-lucide="shield-check" class="w-5 h-5"></i>
+          <span>Culture & Values</span>
+        </button>
+
+        <button data-tab="placements" class="tab-link flex items-center gap-3 w-full px-4 py-3 rounded-xl text-left font-outfit font-medium text-sm transition-all duration-200 hover:bg-psg-blue/5 dark:hover:bg-white/5 text-slate-600 dark:text-slate-400 [&.active]:bg-gradient-to-r [&.active]:from-psg-blue/10 [&.active]:to-psg-lightblue/5 [&.active]:text-psg-blue dark:[&.active]:text-white [&.active]:border-l-4 [&.active]:border-psg-gold">
+          <i data-lucide="briefcase" class="w-5 h-5"></i>
+          <span>Placement Hub</span>
+        </button>
+
+        <button data-tab="alumni" class="tab-link flex items-center gap-3 w-full px-4 py-3 rounded-xl text-left font-outfit font-medium text-sm transition-all duration-200 hover:bg-psg-blue/5 dark:hover:bg-white/5 text-slate-600 dark:text-slate-400 [&.active]:bg-gradient-to-r [&.active]:from-psg-blue/10 [&.active]:to-psg-lightblue/5 [&.active]:text-psg-blue dark:[&.active]:text-white [&.active]:border-l-4 [&.active]:border-psg-gold">
+          <i data-lucide="users" class="w-5 h-5"></i>
+          <span>Alumni Network</span>
+        </button>
+
+        <button data-tab="faculty" class="tab-link flex items-center gap-3 w-full px-4 py-3 rounded-xl text-left font-outfit font-medium text-sm transition-all duration-200 hover:bg-psg-blue/5 dark:hover:bg-white/5 text-slate-600 dark:text-slate-400 [&.active]:bg-gradient-to-r [&.active]:from-psg-blue/10 [&.active]:to-psg-lightblue/5 [&.active]:text-psg-blue dark:[&.active]:text-white [&.active]:border-l-4 [&.active]:border-psg-gold">
+          <i data-lucide="graduation-cap" class="w-5 h-5"></i>
+          <span>Faculty Excellence</span>
+        </button>
+
+        <button data-tab="achievements" class="tab-link flex items-center gap-3 w-full px-4 py-3 rounded-xl text-left font-outfit font-medium text-sm transition-all duration-200 hover:bg-psg-blue/5 dark:hover:bg-white/5 text-slate-600 dark:text-slate-400 [&.active]:bg-gradient-to-r [&.active]:from-psg-blue/10 [&.active]:to-psg-lightblue/5 [&.active]:text-psg-blue dark:[&.active]:text-white [&.active]:border-l-4 [&.active]:border-psg-gold">
+          <i data-lucide="award" class="w-5 h-5"></i>
+          <span>Achievement Wall</span>
+        </button>
+
+        <button data-tab="innovation" class="tab-link flex items-center gap-3 w-full px-4 py-3 rounded-xl text-left font-outfit font-medium text-sm transition-all duration-200 hover:bg-psg-blue/5 dark:hover:bg-white/5 text-slate-600 dark:text-slate-400 [&.active]:bg-gradient-to-r [&.active]:from-psg-blue/10 [&.active]:to-psg-lightblue/5 [&.active]:text-psg-blue dark:[&.active]:text-white [&.active]:border-l-4 [&.active]:border-psg-gold">
+          <i data-lucide="lightbulb" class="w-5 h-5"></i>
+          <span>Innovation & MCA</span>
+        </button>
+
+        <button data-tab="campuslife" class="tab-link flex items-center gap-3 w-full px-4 py-3 rounded-xl text-left font-outfit font-medium text-sm transition-all duration-200 hover:bg-psg-blue/5 dark:hover:bg-white/5 text-slate-600 dark:text-slate-400 [&.active]:bg-gradient-to-r [&.active]:from-psg-blue/10 [&.active]:to-psg-lightblue/5 [&.active]:text-psg-blue dark:[&.active]:text-white [&.active]:border-l-4 [&.active]:border-psg-gold">
+          <i data-lucide="compass" class="w-5 h-5"></i>
+          <span>Clubs & Campus Life</span>
+        </button>
+
+        <button data-tab="map" class="tab-link flex items-center gap-3 w-full px-4 py-3 rounded-xl text-left font-outfit font-medium text-sm transition-all duration-200 hover:bg-psg-blue/5 dark:hover:bg-white/5 text-slate-600 dark:text-slate-400 [&.active]:bg-gradient-to-r [&.active]:from-psg-blue/10 [&.active]:to-psg-lightblue/5 [&.active]:text-psg-blue dark:[&.active]:text-white [&.active]:border-l-4 [&.active]:border-psg-gold">
+          <i data-lucide="globe" class="w-5 h-5"></i>
+          <span>Global Impact Map</span>
+        </button>
+
+        <button data-tab="ai" class="tab-link flex items-center gap-3 w-full px-4 py-3 rounded-xl text-left font-outfit font-medium text-sm transition-all duration-200 hover:bg-psg-blue/5 dark:hover:bg-white/5 text-slate-600 dark:text-slate-400 [&.active]:bg-gradient-to-r [&.active]:from-psg-blue/10 [&.active]:to-psg-lightblue/5 [&.active]:text-psg-blue dark:[&.active]:text-white [&.active]:border-l-4 [&.active]:border-psg-gold">
+          <i data-lucide="cpu" class="w-5 h-5"></i>
+          <span>AI Mentorship Hub</span>
+        </button>
+
+        <button data-tab="prospective" class="tab-link flex items-center gap-3 w-full px-4 py-3 rounded-xl text-left font-outfit font-medium text-sm transition-all duration-200 hover:bg-psg-blue/5 dark:hover:bg-white/5 text-slate-600 dark:text-slate-400 [&.active]:bg-gradient-to-r [&.active]:from-psg-blue/10 [&.active]:to-psg-lightblue/5 [&.active]:text-psg-blue dark:[&.active]:text-white [&.active]:border-l-4 [&.active]:border-psg-gold">
+          <i data-lucide="user-plus" class="w-5 h-5"></i>
+          <span>Future Students</span>
+        </button>
+
+        <button data-tab="admin" class="tab-link flex items-center gap-3 w-full px-4 py-3 rounded-xl text-left font-outfit font-medium text-sm transition-all duration-200 hover:bg-psg-blue/5 dark:hover:bg-white/5 text-slate-600 dark:text-slate-400 [&.active]:bg-gradient-to-r [&.active]:from-psg-blue/10 [&.active]:to-psg-lightblue/5 [&.active]:text-psg-blue dark:[&.active]:text-white [&.active]:border-l-4 [&.active]:border-psg-gold">
+          <i data-lucide="settings" class="w-5 h-5"></i>
+          <span>Admin Portal</span>
+        </button>
+
+      </nav>
+
+      <!-- Sidebar Footer User Profile Simulator -->
+      <div class="p-4 border-t border-slate-200/80 dark:border-white/10">
+        <div class="glass rounded-xl p-3 flex items-center justify-between">
+          <div class="flex items-center gap-2">
+            <div class="w-8 h-8 rounded-full bg-psg-blue text-white font-bold flex items-center justify-center text-xs border border-psg-gold">
+              <span id="user-avatar-initials">G</span>
+            </div>
+            <div>
+              <p id="user-display-name" class="font-outfit font-semibold text-xs leading-none text-slate-700 dark:text-slate-300">Guest Visitor</p>
+              <select id="user-role-select" class="bg-transparent border-none text-[10px] text-slate-400 dark:text-slate-500 font-bold focus:outline-none cursor-pointer mt-1">
+                <option value="guest" selected class="dark:bg-slate-900">Guest</option>
+                <option value="student" class="dark:bg-slate-900">Student</option>
+                <option value="alumni" class="dark:bg-slate-900">Alumnus</option>
+                <option value="admin" class="dark:bg-slate-900">Administrator</option>
+              </select>
+            </div>
+          </div>
+          <button id="notification-bell-btn" class="relative p-2 rounded-lg text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+            <i data-lucide="bell" class="w-4 h-4"></i>
+            <span id="bell-dot" class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-red-500 hidden animate-pulse"></span>
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content Frame -->
+    <main class="flex-1 flex flex-col min-w-0 min-h-screen">
+      
+      <!-- Top Navigation Header -->
+      <header class="sticky top-0 z-30 glass-nav h-16 flex items-center justify-between px-6">
+        <div class="flex items-center gap-4">
+          <!-- Toggle Mobile Nav Button -->
+          <button id="open-sidebar-btn" class="md:hidden p-2 rounded-lg text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800">
+            <i data-lucide="menu" class="w-6 h-6"></i>
+          </button>
+          
+          <div class="hidden sm:flex items-center gap-2 bg-slate-100 dark:bg-white/5 rounded-full px-3 py-1.5 border border-slate-200 dark:border-white/5 text-xs text-slate-500 dark:text-slate-400 font-medium">
+            <span class="inline-block w-2.5 h-2.5 rounded-full bg-green-500 animate-ping"></span>
+            <span>79 Years Legacy Active Portal</span>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-4">
+          <!-- Theme Switcher -->
+          <button id="theme-toggle" class="p-2 rounded-xl text-slate-400 hover:bg-slate-100 dark:hover:bg-white/5 transition-all">
+            <i id="theme-icon-light" data-lucide="sun" class="w-5 h-5 hidden"></i>
+            <i id="theme-icon-dark" data-lucide="moon" class="w-5 h-5"></i>
+          </button>
+          
+          <!-- Virtual Tour Link Button -->
+          <button onclick="document.querySelector('[data-tab=prospective]').click(); document.getElementById('virtual-tour-anchor').scrollIntoView();" class="hidden md:flex items-center gap-1.5 bg-psg-blue hover:bg-psg-lightblue text-white px-4 py-2 rounded-xl text-xs font-outfit font-semibold transition-all shadow-md hover:shadow-lg border border-white/10">
+            <i data-lucide="video" class="w-3.5 h-3.5"></i>
+            <span>Virtual Tour</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- View Containers (Sections) -->
+      <div id="content-area" class="flex-1 p-6 md:p-8 lg:p-10 max-w-7xl mx-auto w-full relative z-10">
+
+        <!-- ---------------- SECTION: HERO / LANDING ---------------- -->
+        <section id="tab-hero" class="tab-content animate-fade-in space-y-12">
+          <!-- Grand Banner -->
+          <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-200/50 dark:border-white/5 aspect-[21/9] flex items-center min-h-[300px]">
+            <img src="psg_gate.png" alt="PSG Entrance Gate" class="absolute inset-0 w-full h-full object-cover brightness-[0.45] dark:brightness-[0.35] transition-all">
+            
+            <div class="absolute inset-0 bg-gradient-to-t from-psg-blue/90 via-transparent to-slate-900/30"></div>
+            
+            <div class="relative z-10 px-8 md:px-12 py-8 flex flex-col justify-end h-full max-w-3xl">
+              <div class="flex items-center gap-3 mb-4 animate-float">
+                <img src="psg_logo.png" alt="PSG Logo" class="w-12 h-12 object-contain bg-white/95 rounded-full p-1 border border-psg-gold shadow-md">
+                <span class="text-xs uppercase tracking-widest text-psg-gold font-extrabold bg-psg-blue/60 backdrop-blur-md px-3 py-1 rounded-full border border-psg-gold/30">PSG College of Arts & Science</span>
+              </div>
+              <h2 class="font-outfit font-black text-3xl md:text-5xl lg:text-6xl text-white leading-tight">
+                Shaping Leaders, Innovators, and Changemakers
+              </h2>
+              <p class="mt-4 text-sm md:text-base text-slate-200 max-w-xl font-light">
+                Since 1947, Coimbatore's pioneer institution fostering educational excellence, research breakthroughs, outstanding placement culture, and globally respected values.
+              </p>
+              <div class="mt-6 flex flex-wrap gap-3">
+                <button onclick="document.querySelector('[data-tab=about]').click()" class="bg-psg-gold hover:bg-psg-goldhover text-psg-blue font-outfit font-bold text-xs md:text-sm px-6 py-3 rounded-xl transition-all btn-premium">Explore Heritage</button>
+                <button onclick="document.querySelector('[data-tab=ai]').click()" class="bg-white/10 hover:bg-white/20 text-white border border-white/20 backdrop-blur-sm font-outfit font-semibold text-xs md:text-sm px-6 py-3 rounded-xl transition-all">Talk to AI Mentor</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Statistics Counter -->
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="glass p-6 rounded-2xl border border-slate-200/50 dark:border-white/5 flex flex-col justify-center items-center text-center">
+              <span class="text-3xl md:text-4xl font-outfit font-black text-psg-blue dark:text-psg-gold" id="counter-years">79</span>
+              <p class="text-xs text-slate-500 dark:text-slate-400 font-bold uppercase mt-1 tracking-wider">Years of Excellence</p>
+            </div>
+            <div class="glass p-6 rounded-2xl border border-slate-200/50 dark:border-white/5 flex flex-col justify-center items-center text-center">
+              <span class="text-3xl md:text-4xl font-outfit font-black text-psg-blue dark:text-psg-gold" id="counter-students">15,000+</span>
+              <p class="text-xs text-slate-500 dark:text-slate-400 font-bold uppercase mt-1 tracking-wider">Active Students</p>
+            </div>
+            <div class="glass p-6 rounded-2xl border border-slate-200/50 dark:border-white/5 flex flex-col justify-center items-center text-center">
+              <span class="text-3xl md:text-4xl font-outfit font-black text-psg-blue dark:text-psg-gold" id="counter-alumni">80,000+</span>
+              <p class="text-xs text-slate-500 dark:text-slate-400 font-bold uppercase mt-1 tracking-wider">Global Alumni</p>
+            </div>
+            <div class="glass p-6 rounded-2xl border border-slate-200/50 dark:border-white/5 flex flex-col justify-center items-center text-center">
+              <span class="text-3xl md:text-4xl font-outfit font-black text-psg-blue dark:text-psg-gold" id="counter-placements">96.8%</span>
+              <p class="text-xs text-slate-500 dark:text-slate-400 font-bold uppercase mt-1 tracking-wider">Placement Rate</p>
+            </div>
+          </div>
+
+          <!-- Feature Quick-access Cards -->
+          <div>
+            <h3 class="font-outfit font-bold text-xl md:text-2xl mb-6 flex items-center gap-2">
+              <i data-lucide="sparkles" class="text-psg-gold w-6 h-6"></i>
+              <span>Interactive Campus Portals</span>
+            </h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+              <div class="glass p-6 rounded-2xl relative overflow-hidden group hover:scale-[1.02] transition-transform duration-300">
+                <div class="w-12 h-12 rounded-xl bg-blue-500/10 text-blue-500 flex items-center justify-center mb-4">
+                  <i data-lucide="target" class="w-6 h-6"></i>
+                </div>
+                <h4 class="font-outfit font-bold text-lg mb-2 text-slate-800 dark:text-white">Placement Excellence</h4>
+                <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed mb-4">Analyze salary graphs, practice mockup interviews, and scan your CV for placement readiness.</p>
+                <button onclick="document.querySelector('[data-tab=placements]').click()" class="text-xs font-semibold text-psg-blue dark:text-psg-gold flex items-center gap-1 group-hover:translate-x-1 transition-transform">Go to Hub <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i></button>
+              </div>
+
+              <div class="glass p-6 rounded-2xl relative overflow-hidden group hover:scale-[1.02] transition-transform duration-300">
+                <div class="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-500 flex items-center justify-center mb-4">
+                  <i data-lucide="award" class="w-6 h-6"></i>
+                </div>
+                <h4 class="font-outfit font-bold text-lg mb-2 text-slate-800 dark:text-white">Alumni Hall of Fame</h4>
+                <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed mb-4">Connect with corporate leaders, scientists, actors, and founders worldwide. Book webinars or mentorship.</p>
+                <button onclick="document.querySelector('[data-tab=alumni]').click()" class="text-xs font-semibold text-psg-blue dark:text-psg-gold flex items-center gap-1 group-hover:translate-x-1 transition-transform">Browse Alumni <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i></button>
+              </div>
+
+              <div class="glass p-6 rounded-2xl relative overflow-hidden group hover:scale-[1.02] transition-transform duration-300">
+                <div class="w-12 h-12 rounded-xl bg-purple-500/10 text-purple-500 flex items-center justify-center mb-4">
+                  <i data-lucide="lightbulb" class="w-6 h-6"></i>
+                </div>
+                <h4 class="font-outfit font-bold text-lg mb-2 text-slate-800 dark:text-white">Innovation & MCA Projects</h4>
+                <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed mb-4">Browse student-built web & mobile projects, startups incubated on campus, and academic research papers.</p>
+                <button onclick="document.querySelector('[data-tab=innovation]').click()" class="text-xs font-semibold text-psg-blue dark:text-psg-gold flex items-center gap-1 group-hover:translate-x-1 transition-transform">See Innovations <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i></button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ---------------- SECTION: ABOUT PSG CAS ---------------- -->
+        <section id="tab-about" class="tab-content animate-fade-in space-y-8 hidden">
+          <div class="text-center max-w-2xl mx-auto space-y-2">
+            <h2 class="font-outfit font-black text-3xl md:text-4xl text-gradient-primary">About PSG CAS</h2>
+            <p class="text-xs text-slate-500 dark:text-slate-400 tracking-widest uppercase font-bold">Leading Arts and Science Institution in South India</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+            <div class="space-y-6">
+              <h3 class="font-outfit font-extrabold text-2xl text-psg-blue dark:text-white">A Sanctuary of Values and Excellence</h3>
+              <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                Established in 1947 in Coimbatore, Tamil Nadu, under the charity trust of PSG & Sons Charities, PSG College of Arts & Science is widely recognized as one of the premier institutions of higher learning in India. With a legacy spanning nearly eight decades, it has stood as a beacon of academic rigor and character building.
+              </p>
+              <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                The college is highly respected for its student-centered learning environment, state-of-the-art facilities, highly cited research faculty, and strong industry collaborations that provide exceptional career trajectories.
+              </p>
+              <div class="grid grid-cols-2 gap-4">
+                <div class="glass p-4 rounded-xl flex items-center gap-3">
+                  <div class="p-2 rounded-lg bg-green-500/10 text-green-500"><i data-lucide="shield" class="w-5 h-5"></i></div>
+                  <div>
+                    <h5 class="font-bold text-xs text-slate-700 dark:text-white">A++ Accredited</h5>
+                    <p class="text-[10px] text-slate-400">By NAAC</p>
+                  </div>
+                </div>
+                <div class="glass p-4 rounded-xl flex items-center gap-3">
+                  <div class="p-2 rounded-lg bg-amber-500/10 text-amber-500"><i data-lucide="book-open" class="w-5 h-5"></i></div>
+                  <div>
+                    <h5 class="font-bold text-xs text-slate-700 dark:text-white">75+ Programs</h5>
+                    <p class="text-[10px] text-slate-400">UG, PG & Research</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <div class="grid grid-cols-2 gap-4">
+              <div class="glass p-6 rounded-2xl space-y-2 hover:border-psg-gold/40 transition-all">
+                <div class="text-psg-blue dark:text-psg-gold mb-2"><i data-lucide="sparkles" class="w-6 h-6"></i></div>
+                <h4 class="font-outfit font-bold text-sm text-slate-800 dark:text-white">Culture & Values</h4>
+                <p class="text-[11px] text-slate-500 dark:text-slate-400 leading-relaxed">Instilling discipline, ethical reasoning, and respect for tradition in every student.</p>
+              </div>
+              <div class="glass p-6 rounded-2xl space-y-2 hover:border-psg-gold/40 transition-all">
+                <div class="text-psg-blue dark:text-psg-gold mb-2"><i data-lucide="trending-up" class="w-6 h-6"></i></div>
+                <h4 class="font-outfit font-bold text-sm text-slate-800 dark:text-white">Industry Ties</h4>
+                <p class="text-[11px] text-slate-500 dark:text-slate-400 leading-relaxed">Collaborations with major corporations for internships, project work, and recruitment.</p>
+              </div>
+              <div class="glass p-6 rounded-2xl space-y-2 hover:border-psg-gold/40 transition-all">
+                <div class="text-psg-blue dark:text-psg-gold mb-2"><i data-lucide="users" class="w-6 h-6"></i></div>
+                <h4 class="font-outfit font-bold text-sm text-slate-800 dark:text-white">Global Network</h4>
+                <p class="text-[11px] text-slate-500 dark:text-slate-400 leading-relaxed">Alumni network linking corporate titans, creative artists, and pioneering researchers.</p>
+              </div>
+              <div class="glass p-6 rounded-2xl space-y-2 hover:border-psg-gold/40 transition-all">
+                <div class="text-psg-blue dark:text-psg-gold mb-2"><i data-lucide="heart" class="w-6 h-6"></i></div>
+                <h4 class="font-outfit font-bold text-sm text-slate-800 dark:text-white">Community Service</h4>
+                <p class="text-[11px] text-slate-500 dark:text-slate-400 leading-relaxed">Fostering active citizenship through NCC, NSS, and local developmental programs.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ---------------- SECTION: HERITAGE TIMELINE ---------------- -->
+        <section id="tab-heritage" class="tab-content animate-fade-in space-y-8 hidden">
+          <div class="text-center max-w-2xl mx-auto space-y-2">
+            <h2 class="font-outfit font-black text-3xl md:text-4xl text-gradient-primary">PSG Heritage & History</h2>
+            <p class="text-xs text-slate-500 dark:text-slate-400 tracking-widest uppercase font-bold">A Chronicles of Milestones (1947 - Present)</p>
+          </div>
+
+          <!-- Era Filter Tabs -->
+          <div class="flex justify-center gap-2">
+            <button data-era="all" class="era-filter active px-4 py-2 rounded-full text-xs font-semibold font-outfit border border-slate-200 dark:border-white/10 hover:bg-slate-100 dark:hover:bg-white/5 [&.active]:bg-psg-blue [&.active]:text-white [&.active]:border-psg-blue">All Eras</button>
+            <button data-era="founding" class="era-filter px-4 py-2 rounded-full text-xs font-semibold font-outfit border border-slate-200 dark:border-white/10 hover:bg-slate-100 dark:hover:bg-white/5 [&.active]:bg-psg-blue [&.active]:text-white [&.active]:border-psg-blue">Founding (1947-1970)</button>
+            <button data-era="gold" class="era-filter px-4 py-2 rounded-full text-xs font-semibold font-outfit border border-slate-200 dark:border-white/10 hover:bg-slate-100 dark:hover:bg-white/5 [&.active]:bg-psg-blue [&.active]:text-white [&.active]:border-psg-blue">Development (1971-2000)</button>
+            <button data-era="modern" class="era-filter px-4 py-2 rounded-full text-xs font-semibold font-outfit border border-slate-200 dark:border-white/10 hover:bg-slate-100 dark:hover:bg-white/5 [&.active]:bg-psg-blue [&.active]:text-white [&.active]:border-psg-blue">Modern Era (2001-Present)</button>
+          </div>
+
+          <!-- Timeline Container -->
+          <div class="relative timeline-line max-w-4xl mx-auto py-10 space-y-12" id="timeline-container">
+            <!-- Dynamic elements will be loaded by javascript -->
+          </div>
+        </section>
+
+        <!-- ---------------- SECTION: CULTURE & VALUES ---------------- -->
+        <section id="tab-culture" class="tab-content animate-fade-in space-y-10 hidden">
+          <div class="text-center max-w-2xl mx-auto space-y-2">
+            <h2 class="font-outfit font-black text-3xl md:text-4xl text-gradient-primary">PSG Culture & Values</h2>
+            <p class="text-xs text-slate-500 dark:text-slate-400 tracking-widest uppercase font-bold">Fostering Integrity, Discipline, and Growth</p>
+          </div>
+
+          <!-- Core Values Grid -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="glass p-6 rounded-2xl text-center space-y-3">
+              <div class="w-12 h-12 rounded-full bg-psg-blue/10 dark:bg-white/5 text-psg-blue dark:text-psg-gold flex items-center justify-center mx-auto border border-psg-gold/20">
+                <i data-lucide="landmark" class="w-6 h-6"></i>
+              </div>
+              <h4 class="font-outfit font-bold text-lg text-slate-800 dark:text-white">Campus Traditions</h4>
+              <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
+                Celebrating rich heritage through regional arts festivals, annual debates, academic symposiums, and a long-standing ethos of mutual respect.
+              </p>
+            </div>
+            
+            <div class="glass p-6 rounded-2xl text-center space-y-3">
+              <div class="w-12 h-12 rounded-full bg-psg-blue/10 dark:bg-white/5 text-psg-blue dark:text-psg-gold flex items-center justify-center mx-auto border border-psg-gold/20">
+                <i data-lucide="gantt-chart-square" class="w-6 h-6"></i>
+              </div>
+              <h4 class="font-outfit font-bold text-lg text-slate-800 dark:text-white">Leadership Development</h4>
+              <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
+                Empowering students to lead club organizations, manage tech summits, run entrepreneurship portals, and participate in campus planning boards.
+              </p>
+            </div>
+
+            <div class="glass p-6 rounded-2xl text-center space-y-3">
+              <div class="w-12 h-12 rounded-full bg-psg-blue/10 dark:bg-white/5 text-psg-blue dark:text-psg-gold flex items-center justify-center mx-auto border border-psg-gold/20">
+                <i data-lucide="scale" class="w-6 h-6"></i>
+              </div>
+              <h4 class="font-outfit font-bold text-lg text-slate-800 dark:text-white">Discipline & Ethics</h4>
+              <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
+                Instilling a deep moral compass, honesty in academic pursuits, work ethic, and civic responsibility, making PSG graduates highly trusted.
+              </p>
+            </div>
+          </div>
+
+          <!-- Testimonial Carousel -->
+          <div class="glass max-w-3xl mx-auto rounded-3xl p-8 md:p-10 relative overflow-hidden">
+            <div class="absolute -right-10 -bottom-10 opacity-5 dark:opacity-10 text-psg-blue dark:text-white">
+              <i data-lucide="quote" class="w-60 h-60"></i>
+            </div>
+            
+            <div class="relative z-10 space-y-6">
+              <div class="flex justify-between items-center">
+                <span class="text-xs font-bold uppercase tracking-widest text-psg-gold bg-psg-blue/10 dark:bg-white/5 px-3 py-1 rounded-full border border-psg-gold/30">Voices of PSG</span>
+                <div class="flex gap-2">
+                  <button id="prev-testimonial" class="w-8 h-8 rounded-full border border-slate-300 dark:border-white/10 flex items-center justify-center hover:bg-slate-100 dark:hover:bg-white/5 text-slate-500 dark:text-slate-300"><i data-lucide="chevron-left" class="w-4 h-4"></i></button>
+                  <button id="next-testimonial" class="w-8 h-8 rounded-full border border-slate-300 dark:border-white/10 flex items-center justify-center hover:bg-slate-100 dark:hover:bg-white/5 text-slate-500 dark:text-slate-300"><i data-lucide="chevron-right" class="w-4 h-4"></i></button>
+                </div>
+              </div>
+
+              <!-- Testimonial Content Block -->
+              <div id="testimonial-slider-container" class="min-h-[140px] flex items-center">
+                <!-- Javascript will render active testimonial here -->
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ---------------- SECTION: PLACEMENT HUB ---------------- -->
+        <section id="tab-placements" class="tab-content animate-fade-in space-y-10 hidden">
+          <div class="text-center max-w-2xl mx-auto space-y-2">
+            <h2 class="font-outfit font-black text-3xl md:text-4xl text-gradient-primary">Placement Excellence Hub</h2>
+            <p class="text-xs text-slate-500 dark:text-slate-400 tracking-widest uppercase font-bold">Unlocking Global Professional Journeys</p>
+          </div>
+
+          <!-- Placement Statistics Grid -->
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            <!-- Graph 1 -->
+            <div class="glass p-6 rounded-2xl lg:col-span-2 space-y-4">
+              <h4 class="font-outfit font-bold text-lg text-slate-800 dark:text-white flex items-center gap-2">
+                <i data-lucide="bar-chart-3" class="text-psg-blue dark:text-psg-gold w-5 h-5"></i>
+                <span>Placement Package Trends (LPA)</span>
+              </h4>
+              <div class="h-64">
+                <canvas id="placement-trend-chart"></canvas>
+              </div>
+            </div>
+            
+            <!-- Key placements quick stats -->
+            <div class="glass p-6 rounded-2xl flex flex-col justify-between space-y-6">
+              <h4 class="font-outfit font-bold text-lg text-slate-800 dark:text-white flex items-center gap-2">
+                <i data-lucide="crown" class="text-psg-blue dark:text-psg-gold w-5 h-5"></i>
+                <span>Placement Highlights</span>
+              </h4>
+              
+              <div class="space-y-4">
+                <div class="flex justify-between items-center border-b border-slate-200/50 dark:border-white/5 pb-2">
+                  <span class="text-xs text-slate-500 dark:text-slate-400 font-medium">Highest Package</span>
+                  <span class="font-outfit font-extrabold text-lg text-green-500">42.5 LPA</span>
+                </div>
+                <div class="flex justify-between items-center border-b border-slate-200/50 dark:border-white/5 pb-2">
+                  <span class="text-xs text-slate-500 dark:text-slate-400 font-medium">Average Package</span>
+                  <span class="font-outfit font-extrabold text-base text-slate-700 dark:text-slate-200">6.8 LPA</span>
+                </div>
+                <div class="flex justify-between items-center border-b border-slate-200/50 dark:border-white/5 pb-2">
+                  <span class="text-xs text-slate-500 dark:text-slate-400 font-medium">Top Recruiting Sector</span>
+                  <span class="font-outfit font-semibold text-xs text-slate-700 dark:text-slate-200 bg-psg-blue/10 dark:bg-white/5 px-2 py-1 rounded">IT & Software</span>
+                </div>
+                <div class="flex justify-between items-center pb-2">
+                  <span class="text-xs text-slate-500 dark:text-slate-400 font-medium">Offers Generated (2025)</span>
+                  <span class="font-outfit font-extrabold text-base text-slate-700 dark:text-slate-200">1,850+</span>
+                </div>
+              </div>
+
+              <!-- CTA to Scorecard -->
+              <button onclick="document.getElementById('readiness-checker-anchor').scrollIntoView()" class="w-full bg-psg-blue hover:bg-psg-lightblue text-white text-xs font-semibold py-3 rounded-xl transition-all shadow-md">Check Your Readiness Score</button>
+            </div>
+          </div>
+
+          <!-- Recruiter Showcase -->
+          <div class="glass p-6 rounded-2xl space-y-4">
+            <h4 class="font-outfit font-bold text-sm text-slate-800 dark:text-white uppercase tracking-wider text-center">Distinguished Recruiter Ecosystem</h4>
+            <div class="grid grid-cols-3 md:grid-cols-6 gap-4 items-center justify-items-center">
+              <div class="text-slate-400 font-bold text-xs uppercase hover:text-psg-blue dark:hover:text-white transition-colors">Microsoft</div>
+              <div class="text-slate-400 font-bold text-xs uppercase hover:text-psg-blue dark:hover:text-white transition-colors">Goldman Sachs</div>
+              <div class="text-slate-400 font-bold text-xs uppercase hover:text-psg-blue dark:hover:text-white transition-colors">Cognizant</div>
+              <div class="text-slate-400 font-bold text-xs uppercase hover:text-psg-blue dark:hover:text-white transition-colors">Deloitte</div>
+              <div class="text-slate-400 font-bold text-xs uppercase hover:text-psg-blue dark:hover:text-white transition-colors">TCS</div>
+              <div class="text-slate-400 font-bold text-xs uppercase hover:text-psg-blue dark:hover:text-white transition-colors">Amazon</div>
+            </div>
+          </div>
+
+          <!-- Interview Experience Sharing -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="glass p-6 rounded-2xl space-y-4">
+              <div class="flex justify-between items-center">
+                <h4 class="font-outfit font-bold text-lg text-slate-800 dark:text-white flex items-center gap-2">
+                  <i data-lucide="message-square" class="w-5 h-5 text-psg-blue dark:text-psg-gold"></i>
+                  <span>Interview Experience Board</span>
+                </h4>
+                <button id="add-experience-btn" class="bg-psg-blue/10 dark:bg-white/5 hover:bg-psg-blue/20 dark:hover:bg-white/10 text-psg-blue dark:text-psg-gold text-xs font-semibold px-3 py-1.5 rounded-lg border border-psg-gold/20">Write Review</button>
+              </div>
+
+              <!-- Experiences Feed -->
+              <div id="experiences-feed" class="space-y-4 max-h-[300px] overflow-y-auto pr-2 scrollbar-thin">
+                <!-- Loaded dynamically by Javascript -->
+              </div>
+            </div>
+
+            <!-- Preparation Roadmap -->
+            <div class="glass p-6 rounded-2xl space-y-4">
+              <h4 class="font-outfit font-bold text-lg text-slate-800 dark:text-white flex items-center gap-2">
+                <i data-lucide="map" class="w-5 h-5 text-psg-blue dark:text-psg-gold"></i>
+                <span>Placement Preparation Roadmap</span>
+              </h4>
+              
+              <div class="space-y-4">
+                <div class="flex gap-4 items-start relative pb-6 border-l-2 border-dashed border-slate-200 dark:border-white/10 pl-4 ml-2 last:border-none">
+                  <div class="absolute -left-2 w-3.5 h-3.5 rounded-full bg-psg-gold"></div>
+                  <div>
+                    <h5 class="font-outfit font-bold text-xs text-slate-700 dark:text-slate-200 uppercase">Phase 1: Skill Consolidation (Semester 1 - 3)</h5>
+                    <p class="text-[11px] text-slate-500 dark:text-slate-400 mt-1 leading-relaxed">Focus on Data Structures, Algorithms, SQL Database Management, and OOP concepts. Create 2 personal coding projects.</p>
+                  </div>
+                </div>
+
+                <div class="flex gap-4 items-start relative pb-6 border-l-2 border-dashed border-slate-200 dark:border-white/10 pl-4 ml-2 last:border-none">
+                  <div class="absolute -left-2 w-3.5 h-3.5 rounded-full bg-psg-blue dark:bg-psg-gold"></div>
+                  <div>
+                    <h5 class="font-outfit font-bold text-xs text-slate-700 dark:text-slate-200 uppercase">Phase 2: Aptitude & Communication (Semester 4)</h5>
+                    <p class="text-[11px] text-slate-500 dark:text-slate-400 mt-1 leading-relaxed">Practice quantitative aptitude tests, verbal reasoning worksheets, and mock group discussions on general trends.</p>
+                  </div>
+                </div>
+
+                <div class="flex gap-4 items-start relative pb-6 border-l-2 border-dashed border-slate-200 dark:border-white/10 pl-4 ml-2 last:border-none">
+                  <div class="absolute -left-2 w-3.5 h-3.5 rounded-full bg-psg-blue dark:bg-psg-gold"></div>
+                  <div>
+                    <h5 class="font-outfit font-bold text-xs text-slate-700 dark:text-slate-200 uppercase">Phase 3: Mock Interviews & Resumes (Semester 5)</h5>
+                    <p class="text-[11px] text-slate-500 dark:text-slate-400 mt-1 leading-relaxed">Refine resume details. Run mock coding interviews and custom company-specific technical reviews.</p>
+                  </div>
+                </div>
+
+                <div class="flex gap-4 items-start relative pl-4 ml-2">
+                  <div class="absolute -left-2 w-3.5 h-3.5 rounded-full bg-green-500"></div>
+                  <div>
+                    <h5 class="font-outfit font-bold text-xs text-slate-700 dark:text-slate-200 uppercase">Phase 4: Drive Operations (Semester 6)</h5>
+                    <p class="text-[11px] text-slate-500 dark:text-slate-400 mt-1 leading-relaxed">Attend corporate pre-placement talks, solve online tests, clear technical rounds, and sign your offer letters!</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Placement Readiness Quiz Section -->
+          <div id="readiness-checker-anchor" class="glass p-8 rounded-3xl space-y-6">
+            <div class="text-center max-w-xl mx-auto space-y-2">
+              <h4 class="font-outfit font-extrabold text-xl text-slate-800 dark:text-white flex items-center justify-center gap-2">
+                <i data-lucide="scan-line" class="text-psg-gold w-6 h-6"></i>
+                <span>Simulated AI Placement Readiness Scorecard</span>
+              </h4>
+              <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">Provide your current profile parameters to analyze your placement standing and receive custom recommended resource materials.</p>
+            </div>
+
+            <!-- Quiz input form -->
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6 max-w-4xl mx-auto" id="readiness-form-container">
+              <div class="flex flex-col gap-1.5">
+                <label class="text-[10px] uppercase font-bold tracking-wider text-slate-500 dark:text-slate-400">Current CGPA</label>
+                <input id="readiness-gpa" type="number" min="0" max="10" step="0.1" placeholder="e.g. 8.5" class="bg-white/50 dark:bg-white/5 border border-slate-200 dark:border-white/10 rounded-xl p-3 text-xs focus:outline-none focus:border-psg-gold">
+              </div>
+              <div class="flex flex-col gap-1.5">
+                <label class="text-[10px] uppercase font-bold tracking-wider text-slate-500 dark:text-slate-400">Project Count</label>
+                <input id="readiness-projects" type="number" min="0" max="20" placeholder="e.g. 3" class="bg-white/50 dark:bg-white/5 border border-slate-200 dark:border-white/10 rounded-xl p-3 text-xs focus:outline-none focus:border-psg-gold">
+              </div>
+              <div class="flex flex-col gap-1.5">
+                <label class="text-[10px] uppercase font-bold tracking-wider text-slate-500 dark:text-slate-400">Key Technology Focus</label>
+                <select id="readiness-track" class="bg-white/50 dark:bg-white/5 border border-slate-200 dark:border-white/10 rounded-xl p-3 text-xs focus:outline-none focus:border-psg-gold text-slate-700 dark:text-slate-300">
+                  <option value="software" class="dark:bg-slate-900">Software Development</option>
+                  <option value="finance" class="dark:bg-slate-900">Finance & Analytics</option>
+                  <option value="design" class="dark:bg-slate-900">UI/UX Design</option>
+                  <option value="science" class="dark:bg-slate-900">Scientific Research</option>
+                </select>
+              </div>
+              <div class="flex flex-col gap-1.5 justify-end">
+                <button id="calculate-readiness-btn" class="bg-psg-blue hover:bg-psg-lightblue text-white text-xs font-semibold py-3.5 rounded-xl transition-all shadow-md">Analyze Profile</button>
+              </div>
+            </div>
+
+            <!-- Quiz Output Dashboard (Initially Hidden) -->
+            <div id="readiness-results-container" class="hidden glass bg-psg-blue/5 border border-psg-gold/20 rounded-2xl p-6 max-w-3xl mx-auto space-y-6">
+              <!-- Dynamically populated by JS -->
+            </div>
+          </div>
+        </section>
+
+        <!-- ---------------- SECTION: ALUMNI NETWORK ---------------- -->
+        <section id="tab-alumni" class="tab-content animate-fade-in space-y-10 hidden">
+          <div class="text-center max-w-2xl mx-auto space-y-2">
+            <h2 class="font-outfit font-black text-3xl md:text-4xl text-gradient-primary">Distinguished Alumni Hall of Fame</h2>
+            <p class="text-xs text-slate-500 dark:text-slate-400 tracking-widest uppercase font-bold">Connecting Generations of PSG Graduates</p>
+          </div>
+
+          <!-- Alumni Filter Grid -->
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+            <div class="flex gap-2 overflow-x-auto pb-2 scrollbar-none">
+              <button data-alumni-cat="all" class="alumni-filter active px-4 py-2 rounded-full text-xs font-semibold font-outfit border border-slate-200 dark:border-white/10 hover:bg-slate-100 dark:hover:bg-white/5 [&.active]:bg-psg-blue [&.active]:text-white [&.active]:border-psg-blue">All Alumni</button>
+              <button data-alumni-cat="tech" class="alumni-filter px-4 py-2 rounded-full text-xs font-semibold font-outfit border border-slate-200 dark:border-white/10 hover:bg-slate-100 dark:hover:bg-white/5 [&.active]:bg-psg-blue [&.active]:text-white [&.active]:border-psg-blue">Software & Tech</button>
+              <button data-alumni-cat="corporate" class="alumni-filter px-4 py-2 rounded-full text-xs font-semibold font-outfit border border-slate-200 dark:border-white/10 hover:bg-slate-100 dark:hover:bg-white/5 [&.active]:bg-psg-blue [&.active]:text-white [&.active]:border-psg-blue">Corporate Leaders</button>
+              <button data-alumni-cat="entrepreneur" class="alumni-filter px-4 py-2 rounded-full text-xs font-semibold font-outfit border border-slate-200 dark:border-white/10 hover:bg-slate-100 dark:hover:bg-white/5 [&.active]:bg-psg-blue [&.active]:text-white [&.active]:border-psg-blue">Entrepreneurs</button>
+              <button data-alumni-cat="art" class="alumni-filter px-4 py-2 rounded-full text-xs font-semibold font-outfit border border-slate-200 dark:border-white/10 hover:bg-slate-100 dark:hover:bg-white/5 [&.active]:bg-psg-blue [&.active]:text-white [&.active]:border-psg-blue">Arts & Artists</button>
+            </div>
+            
+            <div class="relative max-w-xs w-full">
+              <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+              <input id="alumni-search-input" type="text" placeholder="Search profiles or companies..." class="w-full bg-white/50 dark:bg-white/5 border border-slate-200 dark:border-white/10 rounded-full pl-10 pr-4 py-2 text-xs focus:outline-none focus:border-psg-gold">
+            </div>
+          </div>
+
+          <!-- Alumni Grid -->
+          <div id="alumni-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- Dynamically populated by JS -->
+          </div>
+
+          <!-- Mentorship and Webinar Grid -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <!-- Mentorship -->
+            <div class="glass p-6 rounded-2xl space-y-4">
+              <h4 class="font-outfit font-bold text-lg text-slate-800 dark:text-white flex items-center gap-2">
+                <i data-lucide="heart-handshake" class="w-5 h-5 text-psg-blue dark:text-psg-gold"></i>
+                <span>Alumni Mentorship Matchmaker</span>
+              </h4>
+              <p class="text-xs text-slate-500 dark:text-slate-400">Request one-on-one professional guidance. You will be matched with alumni mentors working in your field.</p>
+              
+              <form id="mentorship-form" class="space-y-4 mt-4">
+                <div class="grid grid-cols-2 gap-4">
+                  <div class="flex flex-col gap-1.5">
+                    <label class="text-[10px] uppercase font-bold tracking-wider text-slate-500 dark:text-slate-400">Preferred Topic</label>
+                    <select id="mentor-topic" class="bg-white/50 dark:bg-white/5 border border-slate-200 dark:border-white/10 rounded-xl p-2.5 text-xs focus:outline-none focus:border-psg-gold text-slate-700 dark:text-slate-300">
+                      <option value="coding" class="dark:bg-slate-900">Coding & FAANG prep</option>
+                      <option value="business" class="dark:bg-slate-900">Startup Mentoring</option>
+                      <option value="higher-education" class="dark:bg-slate-900">MS/PhD Admissions</option>
+                    </select>
+                  </div>
+                  <div class="flex flex-col gap-1.5">
+                    <label class="text-[10px] uppercase font-bold tracking-wider text-slate-500 dark:text-slate-400">Your Year</label>
+                    <select id="student-year" class="bg-white/50 dark:bg-white/5 border border-slate-200 dark:border-white/10 rounded-xl p-2.5 text-xs focus:outline-none focus:border-psg-gold text-slate-700 dark:text-slate-300">
+                      <option value="1" class="dark:bg-slate-900">1st Year UG</option>
+                      <option value="2" class="dark:bg-slate-900">2nd Year UG</option>
+                      <option value="3" class="dark:bg-slate-900">3rd Year UG</option>
+                      <option value="pg" class="dark:bg-slate-900">PG Student</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="flex flex-col gap-1.5">
+                  <label class="text-[10px] uppercase font-bold tracking-wider text-slate-500 dark:text-slate-400">Short request details</label>
+                  <textarea id="mentor-details" rows="2" placeholder="Tell the mentor what you'd like to discuss..." class="bg-white/50 dark:bg-white/5 border border-slate-200 dark:border-white/10 rounded-xl p-3 text-xs focus:outline-none focus:border-psg-gold text-slate-700 dark:text-slate-300"></textarea>
+                </div>
+
+                <button type="submit" class="bg-psg-blue hover:bg-psg-lightblue text-white text-xs font-semibold px-4 py-2.5 rounded-xl transition-all shadow-md">Submit Mentorship Request</button>
+              </form>
+            </div>
+
+            <!-- Webinar schedules -->
+            <div class="glass p-6 rounded-2xl space-y-4">
+              <h4 class="font-outfit font-bold text-lg text-slate-800 dark:text-white flex items-center gap-2">
+                <i data-lucide="video" class="w-5 h-5 text-psg-blue dark:text-psg-gold"></i>
+                <span>Alumni webinar schedules</span>
+              </h4>
+              <p class="text-xs text-slate-500 dark:text-slate-400">Sign up to attend virtual workshops and technology fireside talks hosted by distinguished graduates.</p>
+              
+              <div id="webinars-feed" class="space-y-4 mt-4 max-h-[220px] overflow-y-auto pr-2 scrollbar-thin">
+                <!-- Dynamically loaded by Javascript -->
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ---------------- SECTION: FACULTY EXCELLENCE ---------------- -->
+        <section id="tab-faculty" class="tab-content animate-fade-in space-y-10 hidden">
+          <div class="text-center max-w-2xl mx-auto space-y-2">
+            <h2 class="font-outfit font-black text-3xl md:text-4xl text-gradient-primary">Faculty Excellence</h2>
+            <p class="text-xs text-slate-500 dark:text-slate-400 tracking-widest uppercase font-bold">Leading Academic Minds and Researchers</p>
+          </div>
+
+          <!-- Highlight Spotlight Banner -->
+          <div class="glass rounded-3xl p-6 md:p-8 flex flex-col md:flex-row gap-6 items-center">
+            <div class="w-24 h-24 md:w-32 md:h-32 rounded-2xl bg-psg-blue/10 dark:bg-white/5 border border-psg-gold/30 p-2 flex items-center justify-center shrink-0">
+              <i data-lucide="graduation-cap" class="w-16 h-16 text-psg-blue dark:text-psg-gold"></i>
+            </div>
+            <div class="space-y-3 text-center md:text-left flex-1">
+              <span class="text-[10px] font-bold uppercase tracking-widest text-psg-gold bg-psg-blue/10 dark:bg-white/5 px-2.5 py-1 rounded-full border border-psg-gold/30">Faculty Spotlight</span>
+              <h4 class="font-outfit font-extrabold text-xl text-slate-800 dark:text-white">Dr. R. Kannan, PhD</h4>
+              <p class="text-xs text-slate-500 dark:text-slate-400 font-semibold uppercase">Head of Computer Applications | MCA Department</p>
+              <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+                Authored 45+ international journal publications, holds 3 patents in cloud computing workloads optimization, and has mentored over 250+ students in national-level project hackathons.
+              </p>
+              <div class="flex flex-wrap gap-2 justify-center md:justify-start">
+                <span class="text-[10px] bg-slate-100 dark:bg-white/5 px-2.5 py-1 rounded font-medium border border-slate-200 dark:border-white/5">Patent Holder</span>
+                <span class="text-[10px] bg-slate-100 dark:bg-white/5 px-2.5 py-1 rounded font-medium border border-slate-200 dark:border-white/5">45+ Journals</span>
+                <span class="text-[10px] bg-slate-100 dark:bg-white/5 px-2.5 py-1 rounded font-medium border border-slate-200 dark:border-white/5">MCA Head</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Faculty Database & Student Connect -->
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            <!-- Faculty Directory Search -->
+            <div class="glass p-6 rounded-2xl lg:col-span-2 space-y-4">
+              <div class="flex justify-between items-center">
+                <h4 class="font-outfit font-bold text-lg text-slate-800 dark:text-white">Research Showcase</h4>
+                <div class="relative max-w-xs w-full">
+                  <i data-lucide="search" class="w-3.5 h-3.5 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2"></i>
+                  <input id="faculty-search" type="text" placeholder="Search by research area..." class="w-full bg-white/50 dark:bg-white/5 border border-slate-200 dark:border-white/10 rounded-full pl-9 pr-4 py-1.5 text-xs focus:outline-none focus:border-psg-gold">
+                </div>
+              </div>
+              
+              <!-- Research publications lists -->
+              <div id="faculty-publications-list" class="space-y-4 max-h-[350px] overflow-y-auto pr-2 scrollbar-thin">
+                <!-- Dynamically populated by JS -->
+              </div>
+            </div>
+
+            <!-- Faculty-Student Connect booking -->
+            <div class="glass p-6 rounded-2xl space-y-4">
+              <h4 class="font-outfit font-bold text-lg text-slate-800 dark:text-white flex items-center gap-2">
+                <i data-lucide="calendar" class="w-5 h-5 text-psg-blue dark:text-psg-gold"></i>
+                <span>Faculty-Student Connect</span>
+              </h4>
+              <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">Book a simulated guidance slot to discuss research project approvals, internships, or MCA submissions.</p>
+              
+              <form id="faculty-connect-form" class="space-y-3.5 mt-4">
+                <div class="flex flex-col gap-1">
+                  <label class="text-[9px] uppercase font-bold tracking-wider text-slate-500">Select Professor</label>
+                  <select id="connect-prof" class="bg-white/50 dark:bg-white/5 border border-slate-200 dark:border-white/10 rounded-xl p-2 text-xs text-slate-700 dark:text-slate-300">
+                    <option value="Dr. R. Kannan" class="dark:bg-slate-900">Dr. R. Kannan (MCA Dept)</option>
+                    <option value="Dr. S. Priya" class="dark:bg-slate-900">Dr. S. Priya (Chemistry Dept)</option>
+                    <option value="Prof. V. Ashok" class="dark:bg-slate-900">Prof. V. Ashok (Commerce Dept)</option>
+                  </select>
+                </div>
+                
+                <div class="flex flex-col gap-1">
+                  <label class="text-[9px] uppercase font-bold tracking-wider text-slate-500">Topic of Discussion</label>
+                  <input id="connect-topic" type="text" placeholder="e.g. Thesis validation" class="bg-white/50 dark:bg-white/5 border border-slate-200 dark:border-white/10 rounded-xl p-2.5 text-xs focus:outline-none focus:border-psg-gold">
+                </div>
+
+                <div class="grid grid-cols-2 gap-3">
+                  <div class="flex flex-col gap-1">
+                    <label class="text-[9px] uppercase font-bold tracking-wider text-slate-500">Select Date</label>
+                    <input id="connect-date" type="date" class="bg-white/50 dark:bg-white/5 border border-slate-200 dark:border-white/10 rounded-xl p-2 text-xs focus:outline-none focus:border-psg-gold text-slate-700 dark:text-slate-300">
+                  </div>
+                  <div class="flex flex-col gap-1">
+                    <label class="text-[9px] uppercase font-bold tracking-wider text-slate-500">Select Time</label>
+                    <select id="connect-time" class="bg-white/50 dark:bg-white/5 border border-slate-200 dark:border-white/10 rounded-xl p-2 text-xs text-slate-700 dark:text-slate-300">
+                      <option value="10:00 AM" class="dark:bg-slate-900">10:00 AM</option>
+                      <option value="02:30 PM" class="dark:bg-slate-900">02:30 PM</option>
+                      <option value="04:00 PM" class="dark:bg-slate-900">04:00 PM</option>
+                    </select>
+                  </div>
+                </div>
+
+                <button type="submit" class="w-full bg-psg-blue hover:bg-psg-lightblue text-white text-xs font-semibold py-2.5 rounded-xl transition-all shadow-md mt-2">Book Appointment</button>
+              </form>
+            </div>
+          </div>
+        </section>
+
+        <!-- ---------------- SECTION: STUDENT ACHIEVEMENT HUB ---------------- -->
+        <section id="tab-achievements" class="tab-content animate-fade-in space-y-10 hidden">
+          <div class="text-center max-w-2xl mx-auto space-y-2">
+            <h2 class="font-outfit font-black text-3xl md:text-4xl text-gradient-primary">Student Achievement Hub</h2>
+            <p class="text-xs text-slate-500 dark:text-slate-400 tracking-widest uppercase font-bold">Celebrating Academics, Sports, and Innovation</p>
+          </div>
+
+          <!-- Achievement Wall -->
+          <div class="glass p-6 rounded-3xl space-y-6">
+            <div class="flex justify-between items-center border-b border-slate-200/50 dark:border-white/5 pb-4">
+              <h4 class="font-outfit font-bold text-lg text-slate-800 dark:text-white flex items-center gap-2">
+                <i data-lucide="crown" class="text-psg-gold w-5 h-5"></i>
+                <span>National & International Glory Wall</span>
+              </h4>
+              <button id="add-achievement-btn" class="bg-psg-blue hover:bg-psg-lightblue text-white text-xs font-semibold px-4 py-2 rounded-xl transition-all">Submit Achievement</button>
+            </div>
+
+            <!-- Wall Grid -->
+            <div id="achievement-wall-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6">
+              <!-- Loaded dynamically by JS -->
+            </div>
+          </div>
+
+          <!-- Interactive Digital Certificate Generator -->
+          <div class="glass p-8 rounded-3xl space-y-8">
+            <div class="text-center max-w-xl mx-auto space-y-2">
+              <h4 class="font-outfit font-extrabold text-xl text-slate-800 dark:text-white flex items-center justify-center gap-2">
+                <i data-lucide="medal" class="text-psg-gold w-6 h-6 animate-float"></i>
+                <span>Claim Your PSG Achievement Digital Certificate</span>
+              </h4>
+              <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">Enter your credentials below to generate an official institutional digital certificate acknowledging your participation or excellence. Suitable for downloading or printing.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-3xl mx-auto border-b border-slate-200/50 dark:border-white/5 pb-6">
+              <div class="flex flex-col gap-1.5">
+                <label class="text-[10px] uppercase font-bold tracking-wider text-slate-500 dark:text-slate-400">Recipient Name</label>
+                <input id="certificate-name" type="text" placeholder="e.g. Sanjay Kumar R" class="bg-white/50 dark:bg-white/5 border border-slate-200 dark:border-white/10 rounded-xl p-3 text-xs focus:outline-none focus:border-psg-gold">
+              </div>
+              <div class="flex flex-col gap-1.5">
+                <label class="text-[10px] uppercase font-bold tracking-wider text-slate-500 dark:text-slate-400">Achievement Area</label>
+                <select id="certificate-area" class="bg-white/50 dark:bg-white/5 border border-slate-200 dark:border-white/10 rounded-xl p-3 text-xs focus:outline-none focus:border-psg-gold text-slate-700 dark:text-slate-300">
+                  <option value="Smart India Hackathon 2025 winner" class="dark:bg-slate-900">Smart India Hackathon Winner</option>
+                  <option value="Academic Rank Holder - MCA" class="dark:bg-slate-900">Academic Excellence (MCA)</option>
+                  <option value="South Zone Athletics gold medalist" class="dark:bg-slate-900">Sports Gold Medalist</option>
+                  <option value="Outstanding Social Service Volunteer" class="dark:bg-slate-900">Community Service (NSS)</option>
+                </select>
+              </div>
+              <div class="flex flex-col gap-1.5 justify-end">
+                <button id="generate-certificate-btn" class="bg-psg-blue hover:bg-psg-lightblue text-white text-xs font-semibold py-3.5 rounded-xl transition-all shadow-md">Generate Certificate</button>
+              </div>
+            </div>
+
+            <!-- Canvas/Display Area for generated Certificate -->
+            <div id="certificate-print-area" class="hidden max-w-2xl mx-auto aspect-[1.414/1] bg-white text-slate-800 p-8 rounded-xl border-8 border-double border-psg-blue shadow-2xl relative flex flex-col justify-between text-center select-none overflow-hidden">
+              <!-- Watermark details -->
+              <div class="absolute inset-0 opacity-[0.03] flex items-center justify-center pointer-events-none">
+                <img src="psg_logo.png" alt="watermark" class="w-[300px] h-[300px]">
+              </div>
+
+              <!-- Header -->
+              <div class="flex flex-col items-center gap-1.5">
+                <img src="psg_logo.png" alt="PSG CAS Logo" class="w-16 h-16 object-contain">
+                <h3 class="font-outfit font-black text-xl tracking-wider text-psg-blue">PSG COLLEGE OF ARTS & SCIENCE</h3>
+                <p class="text-[9px] uppercase tracking-widest text-slate-500 font-bold">Autonomous College | Affiliated to Bharathiar University | NAAC A++ Grade</p>
+                <div class="w-20 h-0.5 bg-psg-gold mt-1"></div>
+              </div>
+
+              <!-- Body -->
+              <div class="my-4 space-y-2">
+                <p class="text-[10px] tracking-widest uppercase font-bold text-slate-400">CERTIFICATE OF RECOGNITION</p>
+                <p class="text-xs text-slate-500 font-medium">This is proudly presented to</p>
+                <h4 id="cert-out-name" class="font-outfit font-black text-2xl text-slate-800 tracking-wide border-b border-dashed border-slate-300 w-fit mx-auto px-4 py-1">SANJAY KUMAR R</h4>
+                <p class="text-xs text-slate-500 max-w-lg mx-auto leading-relaxed mt-2">
+                  In recognition of their exceptional standing and achievements in the field of <br>
+                  <span id="cert-out-area" class="font-bold text-psg-blue text-sm">Smart India Hackathon 2025 winner</span> <br>
+                  held at the institution, contributing to the rich legacy of excellence.
+                </p>
+              </div>
+
+              <!-- Footer Signatures -->
+              <div class="flex justify-between items-end px-10 text-[10px]">
+                <div class="flex flex-col items-center gap-1">
+                  <div class="font-serif italic text-slate-400">Dr. R. Kannan</div>
+                  <div class="w-24 h-px bg-slate-300"></div>
+                  <span class="text-slate-400 font-bold uppercase text-[8px]">Dean Academics</span>
+                </div>
+                <div class="flex flex-col items-center gap-1">
+                  <span class="text-slate-400 font-mono text-[8px]">Verify ID: PSG-LEG-2026-9285</span>
+                </div>
+                <div class="flex flex-col items-center gap-1">
+                  <div class="font-serif italic text-slate-400">Dr. D. Brindha</div>
+                  <div class="w-24 h-px bg-slate-300"></div>
+                  <span class="text-slate-400 font-bold uppercase text-[8px]">Principal</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Print Trigger Button -->
+            <div id="certificate-print-trigger-container" class="hidden text-center">
+              <button onclick="window.print()" class="bg-psg-gold hover:bg-psg-goldhover text-psg-blue text-xs font-bold px-6 py-3 rounded-xl transition-all shadow-md flex items-center gap-2 mx-auto">
+                <i data-lucide="printer" class="w-4 h-4"></i>
+                <span>Print / Save as PDF</span>
+              </button>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- ---------------- SECTION: INNOVATION & ENTREPRENEURSHIP ---------------- -->
+        <section id="tab-innovation" class="tab-content animate-fade-in space-y-10 hidden">
+          <div class="text-center max-w-2xl mx-auto space-y-2">
+            <h2 class="font-outfit font-black text-3xl md:text-4xl text-gradient-primary">Innovation & MCA Project Hub</h2>
+            <p class="text-xs text-slate-500 dark:text-slate-400 tracking-widest uppercase font-bold">From Campus Classrooms to Incubated Startups</p>
+          </div>
+
+          <!-- Startups grid -->
+          <div class="space-y-6">
+            <h3 class="font-outfit font-bold text-xl text-slate-800 dark:text-white flex items-center gap-2">
+              <i data-lucide="rocket" class="text-psg-gold w-6 h-6"></i>
+              <span>Incubated Startups</span>
+            </h3>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+              <!-- Startup 1 -->
+              <div class="glass p-6 rounded-2xl flex flex-col justify-between space-y-4">
+                <div class="space-y-2">
+                  <div class="flex justify-between items-center">
+                    <span class="text-[9px] bg-green-500/10 text-green-500 border border-green-500/20 px-2 py-0.5 rounded font-bold uppercase">Funded</span>
+                    <span class="text-xs font-bold text-slate-400">Class of 2024</span>
+                  </div>
+                  <h4 class="font-outfit font-extrabold text-lg text-slate-800 dark:text-white">EduScale AI</h4>
+                  <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
+                    Personalized tutoring platform using specialized language models. Started as an MCA final year project and raised ₹25 Lakhs pre-seed.
+                  </p>
+                </div>
+                <div class="flex justify-between items-center pt-2 border-t border-slate-200/50 dark:border-white/5">
+                  <span class="text-[10px] text-slate-400 font-semibold">Founder: Vignesh K.</span>
+                  <span class="text-xs text-psg-gold font-bold">₹25L Raised</span>
+                </div>
+              </div>
+
+              <!-- Startup 2 -->
+              <div class="glass p-6 rounded-2xl flex flex-col justify-between space-y-4">
+                <div class="space-y-2">
+                  <div class="flex justify-between items-center">
+                    <span class="text-[9px] bg-blue-500/10 text-blue-500 border border-blue-500/20 px-2 py-0.5 rounded font-bold uppercase">Pre-Seed</span>
+                    <span class="text-xs font-bold text-slate-400">Class of 2025</span>
+                  </div>
+                  <h4 class="font-outfit font-extrabold text-lg text-slate-800 dark:text-white">SmartWaste Labs</h4>
+                  <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
+                    IoT enabled waste classification bins for clean city governance. Incubated on campus with corporate technology mentors.
+                  </p>
+                </div>
+                <div class="flex justify-between items-center pt-2 border-t border-slate-200/50 dark:border-white/5">
+                  <span class="text-[10px] text-slate-400 font-semibold">Founder: Abirami R.</span>
+                  <span class="text-xs text-psg-gold font-bold">Incubated</span>
+                </div>
+              </div>
+
+              <!-- Startup 3 -->
+              <div class="glass p-6 rounded-2xl flex flex-col justify-between space-y-4">
+                <div class="space-y-2">
+                  <div class="flex justify-between items-center">
+                    <span class="text-[9px] bg-amber-500/10 text-amber-500 border border-amber-500/20 px-2 py-0.5 rounded font-bold uppercase">Scaling</span>
+                    <span class="text-xs font-bold text-slate-400">Class of 2023</span>
+                  </div>
+                  <h4 class="font-outfit font-extrabold text-lg text-slate-800 dark:text-white">FarmTech Solutions</h4>
+                  <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">
+                    AI soil analysis camera systems assisting regional farmers in Coimbatore. Currently employing 12 junior PSG graduates.
+                  </p>
+                </div>
+                <div class="flex justify-between items-center pt-2 border-t border-slate-200/50 dark:border-white/5">
+                  <span class="text-[10px] text-slate-400 font-semibold">Founder: Hari Prasad</span>
+                  <span class="text-xs text-psg-gold font-bold">12 Employees</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project repository search -->
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            <div class="glass p-6 rounded-2xl lg:col-span-2 space-y-6">
+              <div class="flex flex-col sm:flex-row justify-between sm:items-center gap-4">
+                <h4 class="font-outfit font-bold text-lg text-slate-800 dark:text-white">MCA & IT Project Repository</h4>
+                <div class="relative max-w-xs w-full">
+                  <i data-lucide="search" class="w-3.5 h-3.5 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2"></i>
+                  <input id="project-repo-search" type="text" placeholder="Search by technology (React, AI, Python)..." class="w-full bg-white/50 dark:bg-white/5 border border-slate-200 dark:border-white/10 rounded-full pl-9 pr-4 py-1.5 text-xs focus:outline-none focus:border-psg-gold">
+                </div>
+              </div>
+
+              <!-- Projects Lists -->
+              <div id="projects-list-feed" class="space-y-4 max-h-[350px] overflow-y-auto pr-2 scrollbar-thin">
+                <!-- Dynamically loaded by Javascript -->
+              </div>
+            </div>
+
+            <!-- Upload Project Simulator -->
+            <div class="glass p-6 rounded-2xl space-y-4">
+              <h4 class="font-outfit font-bold text-lg text-slate-800 dark:text-white flex items-center gap-2">
+                <i data-lucide="upload-cloud" class="w-5 h-5 text-psg-blue dark:text-psg-gold"></i>
+                <span>Publish Your Project</span>
+              </h4>
+              <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">Submit your MCA or PG project. Upon faculty validation, it will be published to the public showcase repository.</p>
+              
+              <form id="project-upload-form" class="space-y-3.5 mt-4">
+                <div class="flex flex-col gap-1.5">
+                  <label class="text-[9px] uppercase font-bold tracking-wider text-slate-500">Project Title</label>
+                  <input id="upload-title" type="text" placeholder="e.g. Decentralized Voting App" class="bg-white/50 dark:bg-white/5 border border-slate-200 dark:border-white/10 rounded-xl p-2.5 text-xs focus:outline-none focus:border-psg-gold">
+                </div>
+                <div class="flex flex-col gap-1.5">
+                  <label class="text-[9px] uppercase font-bold tracking-wider text-slate-500">Category</label>
+                  <select id="upload-category" class="bg-white/50 dark:bg-white/5 border border-slate-200 dark:border-white/10 rounded-xl p-2 text-xs text-slate-700 dark:text-slate-300 focus:outline-none">
+                    <option value="MCA Project" class="dark:bg-slate-900">MCA Project</option>
+                    <option value="BSc Project" class="dark:bg-slate-900">BSc Project</option>
+                    <option value="Innovation Idea" class="dark:bg-slate-900">Innovation Idea</option>
+                  </select>
+                </div>
+                <div class="flex flex-col gap-1.5">
+                  <label class="text-[9px] uppercase font-bold tracking-wider text-slate-500">Key Technology Stacks (comma separated)</label>
+                  <input id="upload-tech" type="text" placeholder="React, Node.js, Python" class="bg-white/50 dark:bg-white/5 border border-slate-200 dark:border-white/10 rounded-xl p-2.5 text-xs focus:outline-none focus:border-psg-gold">
+                </div>
+                <div class="flex flex-col gap-1.5">
+                  <label class="text-[9px] uppercase font-bold tracking-wider text-slate-500">Short Summary</label>
+                  <textarea id="upload-summary" rows="2" placeholder="Explain what problem your project solves..." class="bg-white/50 dark:bg-white/5 border border-slate-200 dark:border-white/10 rounded-xl p-2.5 text-xs focus:outline-none focus:border-psg-gold"></textarea>
+                </div>
+
+                <button type="submit" class="w-full bg-psg-blue hover:bg-psg-lightblue text-white text-xs font-semibold py-2.5 rounded-xl transition-all shadow-md">Submit to Faculty Queue</button>
+              </form>
+            </div>
+          </div>
+        </section>
+
+        <!-- ---------------- SECTION: CAMPUS LIFE & CLUBS ---------------- -->
+        <section id="tab-campuslife" class="tab-content animate-fade-in space-y-10 hidden">
+          <div class="text-center max-w-2xl mx-auto space-y-2">
+            <h2 class="font-outfit font-black text-3xl md:text-4xl text-gradient-primary">Clubs & Campus Life</h2>
+            <p class="text-xs text-slate-500 dark:text-slate-400 tracking-widest uppercase font-bold">Discover Your Passion Outside the Classroom</p>
+          </div>
+
+          <!-- Clubs grid -->
+          <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+            <!-- Club 1 -->
+            <div class="glass p-5 rounded-2xl flex flex-col justify-between space-y-4 hover:border-psg-gold/30 transition-all">
+              <div class="space-y-2">
+                <div class="w-10 h-10 rounded-xl bg-blue-500/10 text-blue-500 flex items-center justify-center"><i data-lucide="terminal" class="w-5 h-5"></i></div>
+                <h4 class="font-outfit font-bold text-sm text-slate-800 dark:text-white">Technical Coding Club</h4>
+                <p class="text-[11px] text-slate-500 dark:text-slate-400 leading-relaxed">Weekly hackathons, DSA solving rounds, and open-source project development guidance.</p>
+              </div>
+              <button onclick="alert('Successfully registered interest in Technical Coding Club!')" class="w-full bg-slate-100 dark:bg-white/5 hover:bg-psg-blue hover:text-white text-slate-600 dark:text-slate-300 text-xs font-semibold py-2 rounded-xl transition-all border border-slate-200 dark:border-white/5">Join Club</button>
+            </div>
+
+            <!-- Club 2 -->
+            <div class="glass p-5 rounded-2xl flex flex-col justify-between space-y-4 hover:border-psg-gold/30 transition-all">
+              <div class="space-y-2">
+                <div class="w-10 h-10 rounded-xl bg-rose-500/10 text-rose-500 flex items-center justify-center"><i data-lucide="music" class="w-5 h-5"></i></div>
+                <h4 class="font-outfit font-bold text-sm text-slate-800 dark:text-white">Cultural & Music Club</h4>
+                <p class="text-[11px] text-slate-500 dark:text-slate-400 leading-relaxed">Host campus concerts, represent PSG CAS at inter-collegiate festivals, and run music workshops.</p>
+              </div>
+              <button onclick="alert('Successfully registered interest in Cultural & Music Club!')" class="w-full bg-slate-100 dark:bg-white/5 hover:bg-psg-blue hover:text-white text-slate-600 dark:text-slate-300 text-xs font-semibold py-2 rounded-xl transition-all border border-slate-200 dark:border-white/5">Join Club</button>
+            </div>
+
+            <!-- Club 3 -->
+            <div class="glass p-5 rounded-2xl flex flex-col justify-between space-y-4 hover:border-psg-gold/30 transition-all">
+              <div class="space-y-2">
+                <div class="w-10 h-10 rounded-xl bg-amber-500/10 text-amber-500 flex items-center justify-center"><i data-lucide="scroll" class="w-5 h-5"></i></div>
+                <h4 class="font-outfit font-bold text-sm text-slate-800 dark:text-white">Literary & Debating Society</h4>
+                <p class="text-[11px] text-slate-500 dark:text-slate-400 leading-relaxed">Fostering public speaking, creative poetry, debating matches, and publishing the monthly magazine.</p>
+              </div>
+              <button onclick="alert('Successfully registered interest in Literary & Debating Society!')" class="w-full bg-slate-100 dark:bg-white/5 hover:bg-psg-blue hover:text-white text-slate-600 dark:text-slate-300 text-xs font-semibold py-2 rounded-xl transition-all border border-slate-200 dark:border-white/5">Join Club</button>
+            </div>
+
+            <!-- Club 4 -->
+            <div class="glass p-5 rounded-2xl flex flex-col justify-between space-y-4 hover:border-psg-gold/30 transition-all">
+              <div class="space-y-2">
+                <div class="w-10 h-10 rounded-xl bg-green-500/10 text-green-500 flex items-center justify-center"><i data-lucide="shield" class="w-5 h-5"></i></div>
+                <h4 class="font-outfit font-bold text-sm text-slate-800 dark:text-white">NCC & NSS Units</h4>
+                <p class="text-[11px] text-slate-500 dark:text-slate-400 leading-relaxed">Developing citizenship, character, community services, disaster drills, and national integrity campaigns.</p>
+              </div>
+              <button onclick="alert('Successfully registered interest in NCC/NSS!')" class="w-full bg-slate-100 dark:bg-white/5 hover:bg-psg-blue hover:text-white text-slate-600 dark:text-slate-300 text-xs font-semibold py-2 rounded-xl transition-all border border-slate-200 dark:border-white/5">Join Club</button>
+            </div>
+          </div>
+
+          <!-- Events Calendar -->
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            <div class="glass p-6 rounded-2xl lg:col-span-2 space-y-4">
+              <h4 class="font-outfit font-bold text-lg text-slate-800 dark:text-white">Upcoming Events Calendar</h4>
+              <div id="events-calendar-list" class="space-y-4 max-h-[300px] overflow-y-auto pr-2 scrollbar-thin">
+                <!-- Loaded dynamically by Javascript -->
+              </div>
+            </div>
+
+            <!-- Custom Interactive Ticket Drawer (Initially Hidden until booking) -->
+            <div class="glass p-6 rounded-2xl flex flex-col justify-between space-y-6 text-center">
+              <div class="space-y-3">
+                <h4 class="font-outfit font-bold text-base text-slate-800 dark:text-white">Event Registration Ticket</h4>
+                <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">Register for any upcoming event in the calendar list to generate your digital gate ticket instantly.</p>
+              </div>
+
+              <!-- Ticket graphic -->
+              <div id="event-ticket-display" class="hidden border border-dashed border-psg-gold rounded-xl p-4 bg-psg-blue/5 text-slate-800 dark:text-white space-y-4 select-none relative overflow-hidden">
+                <div class="absolute -left-3 top-1/2 -translate-y-1/2 w-6 h-6 rounded-full bg-bg-primary"></div>
+                <div class="absolute -right-3 top-1/2 -translate-y-1/2 w-6 h-6 rounded-full bg-bg-primary"></div>
+                
+                <div class="flex items-center justify-between border-b border-dashed border-slate-300 dark:border-white/10 pb-2">
+                  <span class="text-[9px] uppercase font-bold text-psg-gold tracking-widest">PSG CAS TICKET</span>
+                  <span id="ticket-id" class="text-[8px] font-mono text-slate-400">#PSG-EVT-4929</span>
+                </div>
+                
+                <div>
+                  <h5 id="ticket-event-name" class="font-outfit font-extrabold text-sm text-psg-blue dark:text-white">Gateway Hackathon 2026</h5>
+                  <p id="ticket-event-date" class="text-[10px] text-slate-500 mt-1">June 25, 2026 | GRD Auditorium</p>
+                </div>
+                
+                <div class="flex justify-between items-center text-[9px] text-slate-400 pt-2 border-t border-slate-100 dark:border-white/5">
+                  <span>Name: <span id="ticket-holder" class="font-bold text-slate-600 dark:text-slate-200">Sanjay Kumar</span></span>
+                  <span class="bg-green-500 text-white px-2 py-0.5 rounded font-bold uppercase text-[7px]">CONFIRMED</span>
+                </div>
+              </div>
+              
+              <div id="ticket-help-text" class="text-[11px] text-slate-400 italic">No active ticket booked yet. Select "Get Ticket" on an event.</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ---------------- SECTION: GLOBAL IMPACT MAP ---------------- -->
+        <section id="tab-map" class="tab-content animate-fade-in space-y-8 hidden">
+          <div class="text-center max-w-2xl mx-auto space-y-2">
+            <h2 class="font-outfit font-black text-3xl md:text-4xl text-gradient-primary">PSG Impact Map</h2>
+            <p class="text-xs text-slate-500 dark:text-slate-400 tracking-widest uppercase font-bold">Click Global Hubs to Reveal PSG Graduate Footprints</p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-4 gap-8">
+            <!-- World Map Canvas/SVG -->
+            <div class="glass p-4 rounded-3xl lg:col-span-3 flex items-center justify-center relative overflow-hidden min-h-[350px]">
+              <!-- Custom Vector World Map SVG -->
+              <svg id="world-map-svg" viewBox="0 0 1000 500" class="w-full h-full object-contain select-none">
+                <!-- SVG map outline path (simplified styled outline of continents) -->
+                <path d="M150,150 L180,140 L210,160 L240,150 L270,170 L250,230 L210,260 L200,310 L230,350 L220,400 L200,420 L180,390 L180,350 L160,320 L140,260 Z" fill="currentColor" class="text-slate-200/50 dark:text-white/[0.03]" />
+                <path d="M350,100 L420,80 L480,120 L520,100 L560,130 L600,120 L650,150 L680,200 L710,180 L780,210 L820,180 L880,220 L860,260 L800,280 L760,250 L700,280 L650,300 L620,290 L580,340 L550,380 L560,420 L520,430 L480,380 L460,330 L420,300 L380,250 L340,200 L330,160 Z" fill="currentColor" class="text-slate-200/50 dark:text-white/[0.03]" />
+                
+                <!-- Extra land details -->
+                <rect x="750" y="380" width="100" height="80" rx="40" fill="currentColor" class="text-slate-200/50 dark:text-white/[0.03]" />
+                <rect x="780" y="280" width="60" height="40" rx="20" fill="currentColor" class="text-slate-200/50 dark:text-white/[0.03]" />
+                
+                <!-- Custom Grid lines -->
+                <line x1="0" y1="250" x2="1000" y2="250" stroke="currentColor" stroke-dasharray="5 5" class="text-slate-200 dark:text-white/5" />
+                <line x1="500" y1="0" x2="500" y2="500" stroke="currentColor" stroke-dasharray="5 5" class="text-slate-200 dark:text-white/5" />
+
+                <!-- Interactive Pins/Cities -->
+                <!-- Coimbatore -->
+                <g class="map-node cursor-pointer group" data-city="Coimbatore">
+                  <circle cx="585" cy="275" r="8" fill="#D4AF37" class="animate-ping opacity-75" />
+                  <circle cx="585" cy="275" r="5" fill="#003366" stroke="#D4AF37" stroke-width="2" />
+                  <text x="585" y="260" text-anchor="middle" class="text-[10px] font-outfit font-bold fill-slate-500 dark:fill-slate-400 group-hover:fill-psg-gold transition-colors">Coimbatore</text>
+                </g>
+                <!-- San Francisco -->
+                <g class="map-node cursor-pointer group" data-city="San Francisco">
+                  <circle cx="210" cy="180" r="8" fill="#D4AF37" class="animate-ping opacity-75" />
+                  <circle cx="210" cy="180" r="5" fill="#003366" stroke="#D4AF37" stroke-width="2" />
+                  <text x="210" y="165" text-anchor="middle" class="text-[10px] font-outfit font-bold fill-slate-500 dark:fill-slate-400 group-hover:fill-psg-gold transition-colors">Bay Area</text>
+                </g>
+                <!-- London -->
+                <g class="map-node cursor-pointer group" data-city="London">
+                  <circle cx="450" cy="140" r="8" fill="#D4AF37" class="animate-ping opacity-75" />
+                  <circle cx="450" cy="140" r="5" fill="#003366" stroke="#D4AF37" stroke-width="2" />
+                  <text x="450" y="125" text-anchor="middle" class="text-[10px] font-outfit font-bold fill-slate-500 dark:fill-slate-400 group-hover:fill-psg-gold transition-colors">London</text>
+                </g>
+                <!-- Singapore -->
+                <g class="map-node cursor-pointer group" data-city="Singapore">
+                  <circle cx="680" cy="300" r="8" fill="#D4AF37" class="animate-ping opacity-75" />
+                  <circle cx="680" cy="300" r="5" fill="#003366" stroke="#D4AF37" stroke-width="2" />
+                  <text x="680" y="285" text-anchor="middle" class="text-[10px] font-outfit font-bold fill-slate-500 dark:fill-slate-400 group-hover:fill-psg-gold transition-colors">Singapore</text>
+                </g>
+                <!-- Sydney -->
+                <g class="map-node cursor-pointer group" data-city="Sydney">
+                  <circle cx="810" cy="420" r="8" fill="#D4AF37" class="animate-ping opacity-75" />
+                  <circle cx="810" cy="420" r="5" fill="#003366" stroke="#D4AF37" stroke-width="2" />
+                  <text x="810" y="405" text-anchor="middle" class="text-[10px] font-outfit font-bold fill-slate-500 dark:fill-slate-400 group-hover:fill-psg-gold transition-colors">Sydney</text>
+                </g>
+              </svg>
+            </div>
+
+            <!-- Map statistics card details -->
+            <div class="glass p-6 rounded-3xl flex flex-col justify-between space-y-4" id="map-details-card">
+              <div class="space-y-4">
+                <div class="flex items-center gap-2 pb-3 border-b border-slate-200/50 dark:border-white/5">
+                  <i data-lucide="map-pin" class="text-psg-gold w-5 h-5"></i>
+                  <h4 id="map-details-city" class="font-outfit font-black text-lg text-slate-800 dark:text-white">Coimbatore</h4>
+                </div>
+                
+                <div class="space-y-3 text-xs">
+                  <div class="flex justify-between">
+                    <span class="text-slate-400">Total Alumni</span>
+                    <span id="map-details-count" class="font-bold text-slate-700 dark:text-slate-200">25,000+</span>
+                  </div>
+                  <div class="flex justify-between">
+                    <span class="text-slate-400">Primary Sector</span>
+                    <span id="map-details-sector" class="font-bold text-slate-700 dark:text-slate-200">Edu, IT & Tech</span>
+                  </div>
+                  <div class="flex justify-between">
+                    <span class="text-slate-400">Startups Founded</span>
+                    <span id="map-details-startups" class="font-bold text-slate-700 dark:text-slate-200">45+</span>
+                  </div>
+                </div>
+                
+                <div class="space-y-2 mt-4">
+                  <p class="text-[10px] uppercase font-bold tracking-wider text-slate-400">Regional Success Story</p>
+                  <p id="map-details-story" class="text-[11px] text-slate-500 dark:text-slate-400 leading-relaxed italic">
+                    "The cradle of the institution, fostering thousands of researchers, local corporate leaders, and leading government officers in Tamil Nadu."
+                  </p>
+                </div>
+              </div>
+
+              <div class="text-[10px] text-slate-400 text-center italic border-t border-slate-200/50 dark:border-white/5 pt-2">Click other nodes on map to load metrics</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ---------------- SECTION: AI SUITE ---------------- -->
+        <section id="tab-ai" class="tab-content animate-fade-in space-y-10 hidden">
+          <div class="text-center max-w-2xl mx-auto space-y-2">
+            <h2 class="font-outfit font-black text-3xl md:text-4xl text-gradient-primary">PSG AI Mentorship Suite</h2>
+            <p class="text-xs text-slate-500 dark:text-slate-400 tracking-widest uppercase font-bold">Predicting Careers and Enhancing Student Readiness</p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            <!-- AI Career Mentor Chat -->
+            <div class="glass p-6 rounded-3xl lg:col-span-2 flex flex-col justify-between min-h-[450px]">
+              <div class="space-y-2 border-b border-slate-200/50 dark:border-white/5 pb-3">
+                <h4 class="font-outfit font-bold text-lg text-slate-800 dark:text-white flex items-center gap-2">
+                  <i data-lucide="bot" class="text-psg-gold w-6 h-6 animate-float"></i>
+                  <span>AI Career Mentor</span>
+                </h4>
+                <p class="text-xs text-slate-500 dark:text-slate-400">Ask career path guidance, placements preparation advice, or skills recommendation benchmarks.</p>
+              </div>
+
+              <!-- Chat window feed -->
+              <div id="ai-chat-logs" class="flex-1 overflow-y-auto space-y-4 my-4 pr-2 max-h-[300px] scrollbar-thin text-xs">
+                <!-- Welcome prompt dynamically created -->
+              </div>
+
+              <!-- Input bar -->
+              <form id="ai-chat-form" class="flex gap-2">
+                <input id="ai-chat-input" type="text" placeholder="e.g. Recommended syllabus roadmap for React development..." class="flex-1 bg-white/50 dark:bg-white/5 border border-slate-200 dark:border-white/10 rounded-xl px-4 py-3 text-xs focus:outline-none focus:border-psg-gold">
+                <button type="submit" class="bg-psg-blue hover:bg-psg-lightblue text-white px-5 rounded-xl text-xs font-semibold">Send</button>
+              </form>
+            </div>
+
+            <!-- Success Path Predictor Game Flow -->
+            <div class="glass p-6 rounded-3xl flex flex-col justify-between min-h-[450px] space-y-6">
+              <div class="space-y-2 border-b border-slate-200/50 dark:border-white/5 pb-3">
+                <h4 class="font-outfit font-bold text-base text-slate-800 dark:text-white flex items-center gap-2">
+                  <i data-lucide="compass" class="text-psg-gold w-5 h-5"></i>
+                  <span>AI Success Path Predictor</span>
+                </h4>
+                <p class="text-[11px] text-slate-500 dark:text-slate-400">Step through a decision analyzer to identify your ideal professional path based on interests.</p>
+              </div>
+
+              <!-- Interactive Decision Tree Container -->
+              <div id="predictor-game-container" class="flex-1 flex flex-col justify-center text-center space-y-4">
+                <!-- Dynamically updated by JS -->
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ---------------- SECTION: PROSPECTIVE PORTAL ---------------- -->
+        <section id="tab-prospective" class="tab-content animate-fade-in space-y-12 hidden">
+          <div class="text-center max-w-2xl mx-auto space-y-2">
+            <h2 class="font-outfit font-black text-3xl md:text-4xl text-gradient-primary">Prospective Student Portal</h2>
+            <p class="text-xs text-slate-500 dark:text-slate-400 tracking-widest uppercase font-bold">Why Choose PSG College of Arts & Science?</p>
+          </div>
+
+          <!-- Why choose grid -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="glass p-6 rounded-2xl space-y-3">
+              <div class="w-12 h-12 rounded-xl bg-blue-500/10 text-blue-500 flex items-center justify-center"><i data-lucide="check-circle-2" class="w-6 h-6"></i></div>
+              <h4 class="font-outfit font-bold text-base text-slate-800 dark:text-white">Academic Heritage</h4>
+              <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">Study under a highly-cited, award-winning faculty syllabus with autonomous flexibility designed for industry.</p>
+            </div>
+            
+            <div class="glass p-6 rounded-2xl space-y-3">
+              <div class="w-12 h-12 rounded-xl bg-green-500/10 text-green-500 flex items-center justify-center"><i data-lucide="check-circle-2" class="w-6 h-6"></i></div>
+              <h4 class="font-outfit font-bold text-base text-slate-800 dark:text-white">Proven Careers</h4>
+              <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">Secure placements in global FAANG corporations or leading research hubs before you even complete graduation.</p>
+            </div>
+
+            <div class="glass p-6 rounded-2xl space-y-3">
+              <div class="w-12 h-12 rounded-xl bg-purple-500/10 text-purple-500 flex items-center justify-center"><i data-lucide="check-circle-2" class="w-6 h-6"></i></div>
+              <h4 class="font-outfit font-bold text-base text-slate-800 dark:text-white">Eco-System Support</h4>
+              <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">Access seed funding, innovation incubators, international webinars, and a global alumni registry of 80,000+.</p>
+            </div>
+          </div>
+
+          <!-- Department matching widget -->
+          <div class="glass p-8 rounded-3xl space-y-6">
+            <div class="text-center max-w-xl mx-auto space-y-2">
+              <h4 class="font-outfit font-extrabold text-xl text-slate-800 dark:text-white">Find Your Perfect Department Match</h4>
+              <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed">Select your dominant high-school interest, and our simulated matrix matches you with recommended courses at PSG CAS.</p>
+            </div>
+
+            <div class="flex justify-center gap-2 flex-wrap" id="match-interest-chips">
+              <button class="match-chip px-4 py-2 rounded-full text-xs font-semibold font-outfit border border-slate-200 dark:border-white/10 hover:bg-slate-100 dark:hover:bg-white/5 active" data-match="coding">Coding & Software</button>
+              <button class="match-chip px-4 py-2 rounded-full text-xs font-semibold font-outfit border border-slate-200 dark:border-white/10 hover:bg-slate-100 dark:hover:bg-white/5" data-match="finance">Finance & Stock Markets</button>
+              <button class="match-chip px-4 py-2 rounded-full text-xs font-semibold font-outfit border border-slate-200 dark:border-white/10 hover:bg-slate-100 dark:hover:bg-white/5" data-match="science">Bio-Tech & Chemistry</button>
+              <button class="match-chip px-4 py-2 rounded-full text-xs font-semibold font-outfit border border-slate-200 dark:border-white/10 hover:bg-slate-100 dark:hover:bg-white/5" data-match="arts">Literature & Creative Arts</button>
+            </div>
+
+            <div id="matched-results-container" class="glass bg-psg-blue/5 border border-psg-gold/20 rounded-2xl p-6 max-w-2xl mx-auto text-center space-y-4">
+              <!-- Loaded by JS -->
+            </div>
+          </div>
+
+          <!-- Virtual Campus Tour Banner -->
+          <div id="virtual-tour-anchor" class="glass rounded-3xl overflow-hidden relative min-h-[300px] flex items-center p-8 md:p-12">
+            <div class="absolute inset-0 bg-slate-900/60 z-10"></div>
+            <img src="psg_gate.png" alt="Campus Virtual Tour" class="absolute inset-0 w-full h-full object-cover brightness-[0.4]">
+            
+            <div class="relative z-20 max-w-xl space-y-4 text-white">
+              <span class="text-xs uppercase tracking-widest text-psg-gold font-extrabold bg-psg-blue/80 backdrop-blur-md px-3 py-1 rounded-full border border-psg-gold/30 w-fit block">Interactive Media</span>
+              <h4 class="font-outfit font-black text-2xl md:text-3xl leading-tight">Virtual Tour: Step inside PSG CAS</h4>
+              <p class="text-xs text-slate-200 leading-relaxed font-light">
+                Launch the virtual map tour. Experience the GRD Memorial Library, the innovation startup hubs, computer science labs, smart classrooms, and the sports stadium from your screen.
+              </p>
+              <button onclick="alert('Launching PSG College Virtual Tour (Simulator)...')" class="bg-psg-gold hover:bg-psg-goldhover text-psg-blue font-outfit font-bold text-xs px-6 py-3 rounded-xl transition-all flex items-center gap-2">
+                <i data-lucide="play-circle" class="w-4 h-4"></i>
+                <span>Start Tour (3D)</span>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- ---------------- SECTION: ADMIN PANEL & ANALYTICS ---------------- -->
+        <section id="tab-admin" class="tab-content animate-fade-in space-y-10 hidden">
+          <div class="text-center max-w-2xl mx-auto space-y-2">
+            <h2 class="font-outfit font-black text-3xl md:text-4xl text-gradient-primary">Admin Control Center</h2>
+            <p class="text-xs text-slate-500 dark:text-slate-400 tracking-widest uppercase font-bold">Manage Placements, Events, and Approvals</p>
+          </div>
+
+          <!-- Permission Warning Box if role is not admin -->
+          <div id="admin-permission-block" class="glass border-rose-500/20 bg-rose-500/5 p-6 rounded-2xl text-center space-y-3">
+            <div class="w-12 h-12 rounded-full bg-rose-500/10 text-rose-500 flex items-center justify-center mx-auto"><i data-lucide="shield-alert" class="w-6 h-6"></i></div>
+            <h4 class="font-outfit font-bold text-base text-slate-800 dark:text-white">Admin Privileges Required</h4>
+            <p class="text-xs text-slate-500 dark:text-slate-400 max-w-md mx-auto leading-relaxed">
+              You are currently viewing as a <span class="font-bold" id="current-user-role-label">Guest</span>. To interact with the simulated admin portal actions (approving achievements, publishing events), please switch your role to **Administrator** using the dropdown at the bottom-left sidebar.
+            </p>
+          </div>
+
+          <!-- Admin dashboard layout (Shown when role is Admin) -->
+          <div id="admin-main-dashboard" class="hidden space-y-10">
+            <!-- Analytics panel first -->
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+              <!-- Placements analytic update panel -->
+              <div class="glass p-6 rounded-2xl space-y-4">
+                <h4 class="font-outfit font-bold text-base text-slate-800 dark:text-white">Placements Statistic Overrides</h4>
+                <p class="text-[11px] text-slate-400 leading-relaxed">Modify live placement package trends displayed in the Placement Hub section.</p>
+                
+                <form id="admin-placement-stat-form" class="space-y-3 mt-2">
+                  <div class="flex flex-col gap-1">
+                    <label class="text-[9px] uppercase font-bold tracking-wider text-slate-500">Highest Package (LPA)</label>
+                    <input id="admin-highest-package" type="number" step="0.1" value="42.5" class="bg-white/50 dark:bg-white/5 border border-slate-200 dark:border-white/10 rounded-xl p-2.5 text-xs focus:outline-none">
+                  </div>
+                  <div class="flex flex-col gap-1">
+                    <label class="text-[9px] uppercase font-bold tracking-wider text-slate-500">Average Package (LPA)</label>
+                    <input id="admin-avg-package" type="number" step="0.1" value="6.8" class="bg-white/50 dark:bg-white/5 border border-slate-200 dark:border-white/10 rounded-xl p-2.5 text-xs focus:outline-none">
+                  </div>
+                  <button type="submit" class="w-full bg-psg-blue hover:bg-psg-lightblue text-white text-xs font-semibold py-2.5 rounded-xl transition-all shadow-md">Apply Chart Updates</button>
+                </form>
+              </div>
+
+              <!-- Engagement analytics graphs wrapper -->
+              <div class="glass p-6 rounded-2xl lg:col-span-2 space-y-4">
+                <h4 class="font-outfit font-bold text-base text-slate-800 dark:text-white flex items-center gap-2">
+                  <i data-lucide="line-chart" class="text-psg-gold w-5 h-5"></i>
+                  <span>Alumni Participation & Student Engagement Metrics</span>
+                </h4>
+                <div class="h-56">
+                  <canvas id="admin-engagement-chart"></canvas>
+                </div>
+              </div>
+            </div>
+
+            <!-- Approval Queues -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+              <!-- Achievement approval queue -->
+              <div class="glass p-6 rounded-2xl space-y-4">
+                <h4 class="font-outfit font-bold text-base text-slate-800 dark:text-white flex items-center gap-2">
+                  <i data-lucide="check-square" class="text-psg-gold w-5 h-5"></i>
+                  <span>Pending Achievements Approval Queue</span>
+                </h4>
+                <p class="text-xs text-slate-500 dark:text-slate-400">Approve student-submitted honors before they appear on the public Glory Wall.</p>
+                
+                <div id="admin-achievements-queue" class="space-y-3 max-h-[250px] overflow-y-auto pr-2 scrollbar-thin">
+                  <!-- Dynamically populated by JS -->
+                </div>
+              </div>
+
+              <!-- System Action Logs -->
+              <div class="glass p-6 rounded-2xl space-y-4">
+                <h4 class="font-outfit font-bold text-base text-slate-800 dark:text-white flex items-center gap-2">
+                  <i data-lucide="terminal" class="text-psg-gold w-5 h-5"></i>
+                  <span>Admin System Audit Logs</span>
+                </h4>
+                <p class="text-xs text-slate-500 dark:text-slate-400">Live feed of student and guest interactions, bookings, and form submissions on the website.</p>
+                
+                <div id="admin-system-logs" class="bg-black/80 font-mono text-[10px] text-green-400 rounded-xl p-4 h-48 overflow-y-auto space-y-1.5 scrollbar-thin">
+                  <!-- Dynamically populated by JS -->
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- Footer Bar -->
+      <footer class="glass border-t border-slate-200/80 dark:border-white/10 py-6 text-center text-xs text-slate-500 dark:text-slate-400 space-y-2 mt-auto">
+        <p>© 2026 PSG College of Arts & Science, Coimbatore. All rights reserved.</p>
+        <p class="text-[10px] text-slate-400/80">PSG Legacy Platform • Powered by client-side intelligence</p>
+      </footer>
+    </main>
+
+  </div>
+
+  <!-- FLOATING AI CHAT BOT WIDGET -->
+  <div id="chatbot-widget" class="fixed bottom-6 right-6 z-50 flex flex-col items-end">
+    <!-- Chat log window -->
+    <div id="chatbot-box" class="hidden glass w-80 sm:w-96 rounded-3xl border border-psg-gold/30 shadow-2xl overflow-hidden flex flex-col mb-4 transition-all duration-300">
+      <!-- Title -->
+      <div class="bg-gradient-to-r from-psg-blue to-psg-lightblue p-4 text-white flex justify-between items-center border-b border-white/10">
+        <div class="flex items-center gap-2.5">
+          <div class="w-8 h-8 rounded-full bg-white/20 flex items-center justify-center"><i data-lucide="bot" class="w-4 h-4 text-white animate-float"></i></div>
+          <div>
+            <h5 class="font-outfit font-bold text-xs leading-none">PSG CAS AI assistant</h5>
+            <span class="text-[9px] text-green-300 font-bold uppercase tracking-wider">Online</span>
+          </div>
+        </div>
+        <button id="close-chatbot-btn" class="p-1 rounded hover:bg-white/10"><i data-lucide="x" class="w-4 h-4"></i></button>
+      </div>
+
+      <!-- Messages list -->
+      <div id="chatbot-logs" class="h-64 overflow-y-auto p-4 space-y-3.5 scrollbar-thin text-xs">
+        <!-- Welcomes are dynamic -->
+      </div>
+
+      <!-- Input form -->
+      <form id="chatbot-input-form" class="flex gap-2 p-3 border-t border-slate-200 dark:border-white/10">
+        <input id="chatbot-input" type="text" placeholder="Ask about placements, MCA course, admissions..." class="flex-1 bg-white/50 dark:bg-white/5 border border-slate-200 dark:border-white/10 rounded-xl px-3 py-2 text-xs focus:outline-none focus:border-psg-gold text-slate-800 dark:text-white">
+        <button type="submit" class="bg-psg-blue hover:bg-psg-lightblue text-white px-3 rounded-xl text-xs font-semibold">Send</button>
+      </form>
+    </div>
+
+    <!-- Toggle button -->
+    <button id="toggle-chatbot-btn" class="w-14 h-14 bg-psg-blue hover:bg-psg-lightblue text-white rounded-full flex items-center justify-center shadow-2xl hover:scale-105 border border-white/10 transition-transform relative">
+      <i data-lucide="message-square" class="w-6 h-6"></i>
+      <span class="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-psg-gold text-[9px] font-bold flex items-center justify-center border border-white dark:border-slate-900 text-slate-800">AI</span>
+    </button>
+  </div>
+
+  <!-- Core Logic Script -->
+  <script src="app.js"></script>
+</body>
+</html>
